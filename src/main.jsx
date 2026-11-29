@@ -1147,6 +1147,9 @@ const WEIGHT_TBD = {
   vi: 'Xác nhận theo bản vẽ'
 };
 
+// Languages the UI ships translations for; anything else falls back to English.
+const SUPPORTED_LANGS = ['en', 'vi', 'hi', 'ru', 'pt', 'zh'];
+
 // MOQ note suffixes: [brass, plastic]
 const MOQ_NOTE = {
   en: ['Low Lead Brass Core', 'ABS Injection'],
@@ -1158,8 +1161,15 @@ const MOQ_NOTE = {
 };
 
 function App() {
+  // English is the site default. A visitor's explicit choice is remembered under
+  // xiahua_lang_v2; the legacy key is intentionally ignored so that everyone
+  // (including browsers that once carried 'zh') starts on English.
   const [lang, setLang] = useState(() => {
-    try { return localStorage.getItem('xiahua_lang') || 'en'; } catch (e) { return 'en'; }
+    try {
+      const saved = localStorage.getItem('xiahua_lang_v2');
+      if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
+    } catch (e) { /* storage blocked */ }
+    return 'en';
   });
   const [activeCatalogView, setActiveCatalogView] = useState('lab'); // 'lab' = Interactive configurator, 'catalog' = Standard Grid
   const [selectedLabProduct, setSelectedLabProduct] = useState(products[0]);
@@ -1195,7 +1205,7 @@ function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    try { localStorage.setItem('xiahua_lang', lang); } catch (e) {}
+    try { localStorage.setItem('xiahua_lang_v2', lang); } catch (e) {}
   }, [lang]);
 
   useEffect(() => {
