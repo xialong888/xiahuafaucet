@@ -3,6 +3,17 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Interim host normalisation: keep a single hostname until the edge-level
+         301 redirect rule is active. Runs before paint, so no flash of content. -->
+    <script>
+      (function () {
+        if (location.hostname === 'xiahuafaucet.com') {
+          location.replace(
+            'https://www.xiahuafaucet.com' + location.pathname + location.search + location.hash
+          );
+        }
+      })();
+    </script>
     <!-- B2B SEO Optimization -->
     <title>Fujian Xiahua Sanitary Ware Co., Ltd. | Faucet Handle & Sanitary Accessories OEM/ODM Manufacturer</title>
     <meta name="description" content="Fujian Xiahua Sanitary Ware Co., Ltd. is a leading factory manufacturing ABS faucet handles, shower sliders, and bathroom hardware accessories in Nan'an, China. Professional OEM/ODM exporter serving Southeast Asia, South America, and Middle East." />
