@@ -17,11 +17,12 @@ export const track = (event, params = {}) => {
   }
 };
 
-// Called once on boot. IDs are injected at build time (VITE_GA_ID / VITE_GTM_ID)
-// or left empty until the business creates its GA4 property / GTM container.
+// Called once on boot. IDs are read from window.__SITE_CONFIG__ (public/site-config.js,
+// editable after deploy) and fall back to build-time env vars.
 export const initAnalytics = () => {
-  const gtmId = import.meta.env?.VITE_GTM_ID;
-  const gaId = import.meta.env?.VITE_GA_ID;
+  const cfg = (typeof window !== 'undefined' && window.__SITE_CONFIG__) || {};
+  const gtmId = (cfg.gtmId || '').trim() || import.meta.env?.VITE_GTM_ID;
+  const gaId = (cfg.gaId || '').trim() || import.meta.env?.VITE_GA_ID;
 
   window.dataLayer = window.dataLayer || [];
 
