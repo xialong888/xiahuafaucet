@@ -1210,7 +1210,11 @@ function App() {
 
   useEffect(() => {
     initAnalytics();
-    track('page_view', { page_path: window.location.pathname, page_title: document.title });
+    track('page_view', {
+      page_location: window.location.href,
+      page_path: window.location.pathname,
+      page_title: document.title,
+    });
     return bindGlobalTracking();
   }, []);
 
