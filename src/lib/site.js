@@ -18,10 +18,14 @@ export const BRAND = {
   yearsLabel: '20+',
   yearsText: '20+ Years of Precision Manufacturing',
 
+  // Public address shown in the UI (footer links on the product/blog pages).
   // PENDING: switch to sales@xiahuafaucet.com once the domain mailbox is live.
   rfqEmail: 'sales@xiahuafaucet.com',
-  // Fallback mailbox that is actually monitored today.
-  fallbackEmail: '375039134@qq.com',
+  // Where the browser-side mailto fallback actually delivers. The domain mailbox
+  // has no MX record yet, so the fallback goes to the monitored QQ mailbox
+  // instead of a dead address. Override at runtime with
+  // window.__SITE_CONFIG__.rfqFallbackEmail (public/site-config.js).
+  fallbackSendTo: '375039134@qq.com',
 
   phone: '+86 189 6575 8892',
   whatsapp: '8618965758892',
@@ -40,7 +44,18 @@ export const waLink = (text) =>
     text || 'Hello, I am interested in Xiahua faucet handles and shower accessories.'
   )}`;
 
+// Recipient of the mailto fallback: runtime override first, build-time value second.
+const fallbackRecipient = () => {
+  const runtime =
+    typeof window !== 'undefined' && window.__SITE_CONFIG__
+      ? String(window.__SITE_CONFIG__.rfqFallbackEmail || '').trim()
+      : '';
+  return runtime || BRAND.fallbackSendTo;
+};
+
+// No cc: the message goes straight to the one mailbox the team monitors, so a
+// dead address can never bounce back at the visitor.
 export const rfqMailto = (subject, body) =>
-  `mailto:${BRAND.rfqEmail}?cc=${BRAND.fallbackEmail}&subject=${encodeURIComponent(
-    subject
-  )}&body=${encodeURIComponent(body)}`;
+  `mailto:${fallbackRecipient()}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+    body
+  )}`;

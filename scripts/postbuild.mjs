@@ -7,7 +7,13 @@ import { join } from "node:path";
 const dist = join(process.cwd(), "dist");
 const entry = join(dist, "index.html");
 
-const routes = ["products/abs-faucet-handles", "blog/abs-vs-brass-faucet-handles"];
+// "contact" is a legacy/shortcut URL: the app sees the pathname and replaces
+// it with /#contact, so the entry file only has to exist for the host.
+const routes = [
+  "products/abs-faucet-handles",
+  "blog/abs-vs-brass-faucet-handles",
+  "contact",
+];
 
 if (!existsSync(entry)) {
   console.error("postbuild: dist/index.html missing");
