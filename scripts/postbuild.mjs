@@ -7,12 +7,16 @@ import { join } from "node:path";
 const dist = join(process.cwd(), "dist");
 const entry = join(dist, "index.html");
 
-// "contact" is a legacy/shortcut URL: the app sees the pathname and replaces
-// it with /#contact, so the entry file only has to exist for the host.
+// Contact aliases are shortcut URLs: the app sees the pathname (CONTACT_ALIASES
+// in src/main.jsx) and replaces it with /#contact, so each alias only needs its
+// own entry file for the host to answer 200 instead of 404.
 const routes = [
   "products/abs-faucet-handles",
   "blog/abs-vs-brass-faucet-handles",
   "contact",
+  "contact-us",
+  "inquiry",
+  "rfq",
 ];
 
 if (!existsSync(entry)) {
