@@ -1155,17 +1155,98 @@ const MOQ_NOTE = {
   pt: ['latão baixo chumbo', 'injeção ABS']
 };
 
-function App() {
-  // English is the site default. A visitor's explicit choice is remembered under
-  // xiahua_lang_v2; the legacy key is intentionally ignored so that everyone
-  // (including browsers that once carried 'zh') starts on English.
+// Per-locale home page metadata. Used by the client (document.title / meta on
+// language switch) and mirrored by scripts/postbuild.mjs, which writes the
+// same values into the static HTML of /ru/, /vi/, /hi/, /pt/, /zh/ so search
+// engines and social crawlers see the right language without running JS.
+const HOME_SEO = {
+  en: {
+    ogLocale: 'en_US',
+    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Faucet Handle & Sanitary Accessories OEM/ODM Manufacturer',
+    desc: "Fujian Xiahua Sanitary Ware Co., Ltd. is a leading factory manufacturing ABS faucet handles, shower sliders, and bathroom hardware accessories in Nan'an, China. Professional OEM/ODM exporter serving Southeast Asia, South America, and Middle East."
+  },
+  ru: {
+    ogLocale: 'ru_RU',
+    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Производитель ABS-ручек для смесителей и душевых аксессуаров OEM/ODM',
+    desc: 'Fujian Xiahua Sanitary Ware Co., Ltd. — завод в Наньань, Фуцзянь, Китай. ABS-ручки для смесителей, держатели для душа и быстросъёмные гнёзда для душа. OEM/ODM производство более 20 лет, экспорт в Юго-Восточную Азию, Южную Америку и на Ближний Восток.'
+  },
+  pt: {
+    ogLocale: 'pt_BR',
+    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Fabricante OEM/ODM de alças ABS para torneiras e acessórios de chuveiro',
+    desc: "Fabricante em Nan'an, Fujian, China. Alças ABS para torneiras, suportes deslizantes de chuveiro e encaixes de instalação rápida. Produção OEM/ODM há mais de 20 anos, exportação para Sudeste Asiático, América do Sul e Oriente Médio."
+  },
+  hi: {
+    ogLocale: 'hi_IN',
+    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | ABS फ़ॉसेट हैंडल और शॉवर एक्सेसरीज़ OEM/ODM निर्माता',
+    desc: "चीन के नान'आन, फ़ूजियान में स्थित फ़ैक्टरी। ABS फ़ॉसेट हैंडल, शॉवर स्लाइडर ब्रैकेट और क्विक-इंस्टॉल शॉवर सॉकेट। 20+ वर्षों का OEM/ODM निर्माण अनुभव; दक्षिण-पूर्व एशिया, दक्षिण अमेरिका और मध्य पूर्व को निर्यात।"
+  },
+  vi: {
+    ogLocale: 'vi_VN',
+    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Nhà sản xuất tay gạt sen ABS và phụ kiện phòng tắm OEM/ODM',
+    desc: 'Nhà máy tại Nam An, Phúc Kiến, Trung Quốc. Tay gạt vòi nước ABS, giá đỡ sen trượt và ổ cắm sen lắp nhanh. Gia công OEM/ODM hơn 20 năm, xuất khẩu sang Đông Nam Á, Nam Mỹ và Trung Đông.'
+  },
+  zh: {
+    ogLocale: 'zh_CN',
+    title: '福建厦华卫浴有限公司 | ABS 水龙头手柄与花洒配件 OEM/ODM 制造商',
+    desc: '位于中国福建南安的工厂，生产 ABS 水龙头手柄、花洒滑座、快装花洒插座，20+ 年 OEM/ODM 经验，产品出口东南亚、南美与中东。'
+  }
+};
+
+const homeUrlFor = (lang) =>
+  lang && lang !== 'en' ? `${BRAND.siteUrl}/${lang}/` : `${BRAND.siteUrl}/`;
+
+// Applies the locale home metadata in the browser (after a language switch or
+// on a locale URL). Mirrors the static head written by postbuild.
+function applyHomeSeo(lang) {
+  const s = HOME_SEO[lang] || HOME_SEO.en;
+  const url = homeUrlFor(lang);
+  document.title = s.title;
+  const setMeta = (sel, val) => {
+    const el = document.head.querySelector(sel);
+    if (el) el.setAttribute('content', val);
+  };
+  setMeta('meta[name="description"]', s.desc);
+  setMeta('meta[property="og:title"]', s.title);
+  setMeta('meta[property="og:description"]', s.desc);
+  setMeta('meta[property="og:url"]', url);
+  setMeta('meta[property="og:locale"]', s.ogLocale);
+  setMeta('meta[name="twitter:title"]', s.title);
+  setMeta('meta[name="twitter:description"]', s.desc);
+  setMeta('meta[name="twitter:url"]', url);
+  const canon = document.head.querySelector('link[rel="canonical"]');
+  if (canon) canon.setAttribute('href', url);
+}
+
+function App({ initialLang } = {}) {
+  // English is the site default. A locale URL (/ru/, /vi/, ...) wins; otherwise a
+  // visitor's explicit choice is remembered under xiahua_lang_v2. The legacy key
+  // is intentionally ignored so that everyone starts on English.
   const [lang, setLang] = useState(() => {
+    if (initialLang && SUPPORTED_LANGS.includes(initialLang)) return initialLang;
     try {
       const saved = localStorage.getItem('xiahua_lang_v2');
       if (saved && SUPPORTED_LANGS.includes(saved)) return saved;
     } catch (e) { /* storage blocked */ }
     return 'en';
   });
+
+  // Switch language AND move the URL to the matching locale path so each
+  // language has its own shareable, indexable address.
+  const changeLang = (next) => {
+    if (!SUPPORTED_LANGS.includes(next)) return;
+    setLang(next);
+    try {
+      const base =
+        window.location.pathname.replace(/^\/(ru|vi|hi|pt|zh)(\/|$)/, '/') || '/';
+      const path = next === 'en' ? base : `/${next}${base === '/' ? '/' : base}`;
+      window.history.replaceState(
+        null,
+        '',
+        path + window.location.search + window.location.hash
+      );
+    } catch (e) { /* history blocked */ }
+    applyHomeSeo(next);
+  };
   const [activeCatalogView, setActiveCatalogView] = useState('lab'); // 'lab' = Interactive configurator, 'catalog' = Standard Grid
   const [selectedLabProduct, setSelectedLabProduct] = useState(products[0]);
   const [labMaterial, setLabMaterial] = useState('abs');
@@ -1201,6 +1282,11 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = lang;
     try { localStorage.setItem('xiahua_lang_v2', lang); } catch (e) {}
+    // Keep head metadata aligned with the URL locale (static HTML already has it
+    // for /ru/, /vi/, ...; this covers client-side switches and SPA navigation).
+    const urlLocale =
+      (window.location.pathname.match(/^\/(ru|vi|hi|pt|zh)(\/|$)/) || [])[1] || 'en';
+    if (urlLocale === lang) applyHomeSeo(lang);
   }, [lang]);
 
   useEffect(() => {
@@ -1453,7 +1539,7 @@ function App() {
               <Globe size={16} className="text-slate-500" />
               <select 
                 value={lang} 
-                onChange={(e) => setLang(e.target.value)}
+                onChange={(e) => changeLang(e.target.value)}
                 className="bg-transparent text-sm font-bold text-slate-700 cursor-pointer focus:outline-none pr-1.5"
               >
                 <option value="en">English {flags.en}</option>
@@ -1483,7 +1569,7 @@ function App() {
             <div className="flex items-center bg-slate-100 p-1.5 rounded-lg border border-slate-200">
               <select 
                 value={lang} 
-                onChange={(e) => setLang(e.target.value)}
+                onChange={(e) => changeLang(e.target.value)}
                 className="bg-transparent text-sm font-bold text-slate-700 cursor-pointer focus:outline-none"
               >
                 <option value="en">EN</option>
@@ -3480,8 +3566,15 @@ function App() {
   );
 }
 
-const routePath =
+const rawPath =
   window.location.pathname.replace(/index\.html$/, '').replace(/\/+$/, '') || '/';
+
+// Locale home pages: /ru, /vi, /hi, /pt, /zh (English stays at /). Each has its
+// own static HTML entry written by scripts/postbuild.mjs with translated head
+// metadata + hreflang, so search engines see one indexable URL per language.
+const LOCALE_HOME = { '/ru': 'ru', '/vi': 'vi', '/hi': 'hi', '/pt': 'pt', '/zh': 'zh' };
+const routeLocale = LOCALE_HOME[rawPath.toLowerCase()] || 'en';
+const routePath = routeLocale === 'en' ? rawPath : '/';
 
 // Short / legacy URLs that should land on the enquiry block instead of a 404.
 // The host has no redirect configuration, so dist/contact/index.html is
@@ -3491,13 +3584,13 @@ const CONTACT_ALIASES = ['/contact', '/contact-us', '/inquiry', '/rfq'];
 const contactAlias = CONTACT_ALIASES.includes(routePath.toLowerCase());
 
 const ROUTES = {
-  '/': <App />,
+  '/': <App initialLang={routeLocale} />,
   '/products/abs-faucet-handles': <ProductABSHandles />,
   '/blog/abs-vs-brass-faucet-handles': <BlogABSvsBrass />,
 };
 
 const CurrentPage = contactAlias
-  ? <App />
+  ? <App initialLang="en" />
   : ROUTES[routePath] || <NotFound path={routePath} />;
 
 createRoot(document.getElementById('root')).render(CurrentPage);
