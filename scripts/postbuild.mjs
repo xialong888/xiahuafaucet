@@ -133,12 +133,27 @@ function withHead(html, { lang, title, desc, url, ogLocale, alternates }) {
 
 const baseHtml = readFileSync(entry, "utf8");
 
+// Prerendered #root markup (scripts/prerender.mjs -> ./prerender/*.html).
+// Injected when present so crawlers that ignore JS still receive the full page.
+// When a fragment is missing (first build before running prerender) the entry
+// keeps the empty <div id="root"></div> and the SPA renders it as before.
+const PRERENDER_DIR = join(process.cwd(), "prerender");
+function injectRoot(html, key) {
+  const frag = join(PRERENDER_DIR, `${key}.html`);
+  if (!existsSync(frag)) return html;
+  const markup = readFileSync(frag, "utf8");
+  return html.replace('<div id="root"></div>', () => `<div id="root">${markup}</div>`);
+}
+
 // 1) English home: keep the copy but add the hreflang cluster.
 writeFileSync(
   entry,
-  baseHtml.replace(
-    /<link rel="canonical" href="([^"]*)" \/>/,
-    (m, href) => `<link rel="canonical" href="${href}" />\n${hreflangBlock(cluster(""))}`
+  injectRoot(
+    baseHtml.replace(
+      /<link rel="canonical" href="([^"]*)" \/>/,
+      (m, href) => `<link rel="canonical" href="${href}" />\n${hreflangBlock(cluster(""))}`
+    ),
+    "home-en"
   ),
   "utf8"
 );
@@ -147,14 +162,17 @@ console.log("postbuild: hreflang -> / (en)");
 // 2) Locale home entries: /ru/, /vi/, /hi/, /pt/, /zh/
 for (const code of LOCALES.filter((c) => c !== "en")) {
   const s = HOME_SEO[code];
-  const html = withHead(baseHtml, {
-    lang: code,
-    title: s.title,
-    desc: s.desc,
-    url: urlFor("", code),
-    ogLocale: OG_LOCALE[code],
-    alternates: cluster(""),
-  });
+  const html = injectRoot(
+    withHead(baseHtml, {
+      lang: code,
+      title: s.title,
+      desc: s.desc,
+      url: urlFor("", code),
+      ogLocale: OG_LOCALE[code],
+      alternates: cluster(""),
+    }),
+    `home-${code}`
+  );
   const dir = join(dist, code);
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), html, "utf8");
@@ -172,14 +190,17 @@ const PAGES = [
 for (const page of PAGES) {
   for (const code of LOCALES) {
     const meta = SEO[page.key][code] || SEO[page.key].en;
-    const html = withHead(baseHtml, {
-      lang: code,
-      title: meta.title,
-      desc: meta.desc,
-      url: urlFor(page.route, code),
-      ogLocale: OG_LOCALE[code],
-      alternates: cluster(page.route),
-    });
+    const html = injectRoot(
+      withHead(baseHtml, {
+        lang: code,
+        title: meta.title,
+        desc: meta.desc,
+        url: urlFor(page.route, code),
+        ogLocale: OG_LOCALE[code],
+        alternates: cluster(page.route),
+      }),
+      `${page.key}-${code}`
+    );
     const dir = code === "en" ? join(dist, page.route) : join(dist, code, page.route);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html, "utf8");
