@@ -1217,6 +1217,35 @@ function applyHomeSeo(lang) {
   if (canon) canon.setAttribute('href', url);
 }
 
+// In-page links from the homepage to the standalone detail pages. Search
+// engines discover the product/blog URLs mainly through these internal links.
+const INNER_LINKS = {
+  en: {
+    product: 'ABS Faucet Handles — full specifications',
+    blog: 'Buyer guide: ABS vs Brass Faucet Handles',
+  },
+  ru: {
+    product: 'ABS-ручки для смесителей — полные характеристики',
+    blog: 'Руководство: ABS или латунь',
+  },
+  pt: {
+    product: 'Alças ABS para torneiras — especificações completas',
+    blog: 'Guia: alças ABS vs latão',
+  },
+  hi: {
+    product: 'ABS फ़ॉसेट हैंडल — पूर्ण विनिर्देश',
+    blog: 'गाइड: ABS बनाम पीतल हैंडल',
+  },
+  vi: {
+    product: 'Tay gạt vòi ABS — thông số đầy đủ',
+    blog: 'Hướng dẫn: tay gạt ABS và đồng thau',
+  },
+  zh: {
+    product: 'ABS 水龙头手柄 — 完整规格',
+    blog: '采购指南：ABS 与黄铜手柄',
+  },
+};
+
 function App({ initialLang } = {}) {
   // English is the site default. A locale URL (/ru/, /vi/, ...) wins; otherwise a
   // visitor's explicit choice is remembered under xiahua_lang_v2. The legacy key
@@ -1891,6 +1920,22 @@ function App({ initialLang } = {}) {
               }}>
               {t.catalogLede}
             </p>
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <a
+                href={`${lang === 'en' ? '' : `/${lang}`}/products/abs-faucet-handles/`}
+                className="inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm font-bold text-blue-900 transition-colors hover:bg-blue-100"
+              >
+                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).product}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`}
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
+              >
+                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).blog}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
           </div>
 
           {/* Dual-Mode View Switcher Tabs (Highly interactive layout switcher) */}
@@ -3186,6 +3231,20 @@ function App({ initialLang } = {}) {
               <p className="text-slate-400 text-sm font-semibold max-w-2xl">
                 {t.footerAddress}
               </p>
+              <div className="flex flex-wrap gap-x-6 gap-y-2 pt-1 text-sm font-bold text-blue-300">
+                <a
+                  href={`${lang === 'en' ? '' : `/${lang}`}/products/abs-faucet-handles/`}
+                  className="hover:text-white hover:underline"
+                >
+                  {(INNER_LINKS[lang] || INNER_LINKS.en).product}
+                </a>
+                <a
+                  href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`}
+                  className="hover:text-white hover:underline"
+                >
+                  {(INNER_LINKS[lang] || INNER_LINKS.en).blog}
+                </a>
+              </div>
             </div>
 
             {/* Right side contact methods */}
