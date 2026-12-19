@@ -3569,12 +3569,18 @@ function App({ initialLang } = {}) {
 const rawPath =
   window.location.pathname.replace(/index\.html$/, '').replace(/\/+$/, '') || '/';
 
-// Locale home pages: /ru, /vi, /hi, /pt, /zh (English stays at /). Each has its
-// own static HTML entry written by scripts/postbuild.mjs with translated head
-// metadata + hreflang, so search engines see one indexable URL per language.
-const LOCALE_HOME = { '/ru': 'ru', '/vi': 'vi', '/hi': 'hi', '/pt': 'pt', '/zh': 'zh' };
-const routeLocale = LOCALE_HOME[rawPath.toLowerCase()] || 'en';
-const routePath = routeLocale === 'en' ? rawPath : '/';
+// Locale prefixes: /ru, /vi, /hi, /pt, /zh — /ru/ is the Russian home,
+// /ru/products/... the Russian inner page. Every locale URL has its own static
+// HTML entry written by scripts/postbuild.mjs with translated head metadata +
+// hreflang, so search engines see one indexable URL per language.
+const LOCALE_CODES = ['ru', 'vi', 'hi', 'pt', 'zh'];
+const _segments = rawPath.split('/').filter(Boolean);
+let routeLocale = 'en';
+let routePath = rawPath;
+if (_segments.length && LOCALE_CODES.includes(_segments[0].toLowerCase())) {
+  routeLocale = _segments[0].toLowerCase();
+  routePath = `/${_segments.slice(1).join('/')}`;
+}
 
 // Short / legacy URLs that should land on the enquiry block instead of a 404.
 // The host has no redirect configuration, so dist/contact/index.html is
@@ -3585,8 +3591,8 @@ const contactAlias = CONTACT_ALIASES.includes(routePath.toLowerCase());
 
 const ROUTES = {
   '/': <App initialLang={routeLocale} />,
-  '/products/abs-faucet-handles': <ProductABSHandles />,
-  '/blog/abs-vs-brass-faucet-handles': <BlogABSvsBrass />,
+  '/products/abs-faucet-handles': <ProductABSHandles lang={routeLocale} />,
+  '/blog/abs-vs-brass-faucet-handles': <BlogABSvsBrass lang={routeLocale} />,
 };
 
 const CurrentPage = contactAlias
