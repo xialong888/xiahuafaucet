@@ -2,9 +2,9 @@
 // Body is an ordered list of blocks so every locale renders the same layout.
 export const BLOG_COPY = {
   "en": {
-    "crumb": "Blog / ABS vs Brass",
+    "crumb": "Blog / ABS vs Zinc Alloy",
     "eyebrow": "Buyer guide",
-    "h1": "ABS vs Brass Faucet Handles: Which Should You Specify?",
+    "h1": "ABS vs Zinc Alloy Faucet Handles: Which Should You Specify?",
     "publishedLabel": "Published {date} · 9 min read",
     "relatedTitle": "Related page",
     "relatedText": "ABS faucet handles — models, finishes and specifications",
@@ -100,9 +100,9 @@ export const BLOG_COPY = {
     ]
   },
   "ru": {
-    "crumb": "Блог / ABS или латунь",
+    "crumb": "Блог / ABS или цинковый сплав",
     "eyebrow": "Руководство покупателя",
-    "h1": "ABS или латунь: какие ручки для смесителя выбрать?",
+    "h1": "ABS или цинковый сплав: какие ручки для смесителя выбрать?",
     "publishedLabel": "Опубликовано {date} · 9 мин чтения",
     "relatedTitle": "Связанная страница",
     "relatedText": "ABS-ручки для смесителей — модели, покрытия и характеристики",
@@ -198,9 +198,9 @@ export const BLOG_COPY = {
     ]
   },
   "pt": {
-    "crumb": "Blog / ABS vs latão",
+    "crumb": "Blog / ABS vs liga de zinco",
     "eyebrow": "Guia do comprador",
-    "h1": "Alças ABS vs latão para torneiras: qual especificar?",
+    "h1": "Alças ABS vs liga de zinco para torneiras: qual especificar?",
     "publishedLabel": "Publicado em {date} · 9 min de leitura",
     "relatedTitle": "Página relacionada",
     "relatedText": "Alças ABS para torneiras — modelos, acabamentos e especificações",
@@ -296,9 +296,9 @@ export const BLOG_COPY = {
     ]
   },
   "hi": {
-    "crumb": "ब्लॉग / ABS बनाम पीतल",
+    "crumb": "ब्लॉग / ABS बनाम जस्ता मिश्र",
     "eyebrow": "खरीदार गाइड",
-    "h1": "ABS बनाम पीतल फ़ॉसेट हैंडल: किसे चुनें?",
+    "h1": "ABS बनाम जस्ता-मिश्र फ़ॉसेट हैंडल: किसे चुनें?",
     "publishedLabel": "प्रकाशित {date} · 9 मिनट पठन",
     "relatedTitle": "संबंधित पृष्ठ",
     "relatedText": "ABS फ़ॉसेट हैंडल — मॉडल, फ़िनिश और विनिर्देश",
@@ -394,9 +394,9 @@ export const BLOG_COPY = {
     ]
   },
   "vi": {
-    "crumb": "Blog / ABS và đồng thau",
+    "crumb": "Blog / ABS và hợp kim kẽm",
     "eyebrow": "Hướng dẫn cho nhà mua hàng",
-    "h1": "Tay gạt vòi ABS và đồng thau: nên chọn loại nào?",
+    "h1": "Tay gạt vòi ABS và hợp kim kẽm: nên chọn loại nào?",
     "publishedLabel": "Đăng ngày {date} · 9 phút đọc",
     "relatedTitle": "Trang liên quan",
     "relatedText": "Tay gạt vòi ABS — mã hàng, lớp hoàn thiện và thông số",
@@ -492,9 +492,9 @@ export const BLOG_COPY = {
     ]
   },
   "zh": {
-    "crumb": "博客 / ABS 与黄铜",
+    "crumb": "博客 / ABS 与锌合金",
     "eyebrow": "采购指南",
-    "h1": "ABS 还是黄铜水龙头手柄：该选哪一种？",
+    "h1": "ABS 还是锌合金水龙头手柄：该选哪一种？",
     "publishedLabel": "发布于 {date} · 阅读约 9 分钟",
     "relatedTitle": "相关页面",
     "relatedText": "ABS 水龙头手柄 — 型号、表面与规格",

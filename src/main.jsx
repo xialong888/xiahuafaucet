@@ -1222,27 +1222,27 @@ function applyHomeSeo(lang) {
 const INNER_LINKS = {
   en: {
     product: 'ABS Faucet Handles — full specifications',
-    blog: 'Buyer guide: ABS vs Brass Faucet Handles',
+    blog: 'Buyer guide: ABS vs Zinc Alloy Faucet Handles',
   },
   ru: {
     product: 'ABS-ручки для смесителей — полные характеристики',
-    blog: 'Руководство: ABS или латунь',
+    blog: 'Руководство: ABS или цинковый сплав',
   },
   pt: {
     product: 'Alças ABS para torneiras — especificações completas',
-    blog: 'Guia: alças ABS vs latão',
+    blog: 'Guia: alças ABS vs liga de zinco',
   },
   hi: {
     product: 'ABS फ़ॉसेट हैंडल — पूर्ण विनिर्देश',
-    blog: 'गाइड: ABS बनाम पीतल हैंडल',
+    blog: 'गाइड: ABS बनाम जस्ता-मिश्र हैंडल',
   },
   vi: {
     product: 'Tay gạt vòi ABS — thông số đầy đủ',
-    blog: 'Hướng dẫn: tay gạt ABS và đồng thau',
+    blog: 'Hướng dẫn: tay gạt ABS và hợp kim kẽm',
   },
   zh: {
     product: 'ABS 水龙头手柄 — 完整规格',
-    blog: '采购指南：ABS 与黄铜手柄',
+    blog: '采购指南：ABS 与锌合金手柄',
   },
 };
 
