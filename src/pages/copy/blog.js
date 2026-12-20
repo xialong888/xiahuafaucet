@@ -37,8 +37,8 @@ export const BLOG_COPY = {
           ],
           [
             "Corrosion",
-            "Cannot rust; plating is decorative",
-            "Plating failure exposes metal and corrodes"
+            "Will not rust; the plating matches zinc-alloy handles",
+            "Zinc-alloy handles tend to rust and corrode in certain environments"
           ],
           [
             "Repairability",
@@ -135,8 +135,8 @@ export const BLOG_COPY = {
           ],
           [
             "Коррозия",
-            "Не ржавеет; покрытие декоративное",
-            "Повреждение покрытия обнажает металл и ведёт к коррозии"
+            "Не ржавеет; покрытие такое же, как у ручек из цинкового сплава",
+            "Ручки из цинкового сплава в некоторых условиях ржавеют и корродируют"
           ],
           [
             "Ремонтопригодность",
@@ -233,8 +233,8 @@ export const BLOG_COPY = {
           ],
           [
             "Corrosão",
-            "Não enferruja; a galvanização é decorativa",
-            "Falha na camada expõe o metal e corrói"
+            "Não enferruja; a galvanização é a mesma das alças de liga de zinco",
+            "Alças de liga de zinco enferrujam e corroem em certos ambientes"
           ],
           [
             "Reparabilidade",
@@ -331,8 +331,8 @@ export const BLOG_COPY = {
           ],
           [
             "संक्षारण",
-            "जंग नहीं लगती; प्लेटिंग सजावटी है",
-            "प्लेटिंग टूटने पर धातु खुलती है और जंग लगती है"
+            "जंग नहीं लगती; प्लेटिंग जस्ता-मिश्र हैंडल जैसी ही होती है",
+            "जस्ता-मिश्र हैंडल कुछ खास परिस्थितियों में जंग और संक्षारण से ग्रस्त हो जाते हैं"
           ],
           [
             "मरम्मत",
@@ -429,8 +429,8 @@ export const BLOG_COPY = {
           ],
           [
             "Ăn mòn",
-            "Không gỉ; lớp mạ chỉ để trang trí",
-            "Lớp mạ hỏng làm lộ kim loại và ăn mòn"
+            "Không gỉ; lớp mạ giống tay gạt hợp kim kẽm",
+            "Tay gạt hợp kim kẽm dễ gỉ và ăn mòn trong một số môi trường nhất định"
           ],
           [
             "Khả năng sửa chữa",
@@ -527,8 +527,8 @@ export const BLOG_COPY = {
           ],
           [
             "耐腐蚀",
-            "不会生锈；电镀层只是装饰",
-            "镀层破损后金属外露并腐蚀"
+            "不会生锈，电镀层和锌合金手柄一致",
+            "锌合金手柄在特定环境中容易生锈腐蚀"
           ],
           [
             "可维修性",
