@@ -24,17 +24,12 @@ export const BLOG_COPY = {
           ['Tooling', 'Injection mould, fast to cut and revise', 'Die casting + machining, slower to revise'],
           ['Colour changes', 'New mould or paint step per variant', 'Usually plating or PVD line change'],
           ['Repairability', 'Part is replaced, not re-plated', 'Can be re-polished in some cases'],
-          ['Perceived value', 'Lower in some showroom contexts', 'Higher in traditional markets'],
         ],
       },
-      { t: 'h2', text: '2. Where ABS wins — and where it does not' },
+      { t: 'h2', text: '2. Where ABS wins' },
       {
         t: 'p',
         text: 'ABS wins when the handle is a cosmetic interface, not a structural one: single-lever mixers, shower handles, push-button sliders. There the load is low, the shape is complex, and the finish is what the buyer sees. Plastic also solves the two failure modes that generate warranty claims in humid markets — rust bleeding at the seam and plating blistering over a cast surface.',
-      },
-      {
-        t: 'p',
-        text: 'Choose metal when the handle carries torque for decades, when the specification is written by a plumbing code that names brass, or when the market simply expects weight in the hand. In Gulf and Eastern-European retail, for example, a heavy handle is still read as quality; fighting that perception costs more in marketing than the material saves.',
       },
       { t: 'h2', text: '3. The plating question' },
       {
@@ -73,7 +68,6 @@ export const BLOG_COPY = {
           'Sampling and approval gates before mass production',
         ],
       },
-      { t: 'h2', text: 'Bottom line' },
       {
         t: 'p',
         text: 'Specify ABS when the handle is cosmetic, the shape matters and the launch window is short; specify metal when the market or the code demands it. Either way, the specification — not the material name — is what protects you after the container ships.',
@@ -104,17 +98,12 @@ export const BLOG_COPY = {
           ['Оснастка', 'Пресс-форма для литья, быстро изготавливается и дорабатывается', 'Литьё под давлением + мехобработка, доработка медленнее'],
           ['Смена цвета', 'Новая форма или этап окраски для каждого варианта', 'Обычно переналадка линии гальваники или PVD'],
           ['Ремонтопригодность', 'Деталь заменяется, а не перепокрывается', 'В некоторых случаях можно переполировать'],
-          ['Воспринимаемая ценность', 'Ниже в некоторых шоурумах', 'Выше на традиционных рынках'],
         ],
       },
-      { t: 'h2', text: '2. Где ABS выигрывает — а где нет' },
+      { t: 'h2', text: '2. Где ABS выигрывает' },
       {
         t: 'p',
         text: 'ABS выигрывает, когда ручка — это декоративный элемент, а не силовая деталь: однорычажные смесители, душевые ручки, кнопочные ползунки. Нагрузка там невелика, форма сложная, а покупатель видит именно покрытие. Пластик также решает две причины гарантийных обращений во влажном климате — ржавчину по шву и вспучивание покрытия над литой поверхностью.',
-      },
-      {
-        t: 'p',
-        text: 'Металл выбирают, когда ручка десятилетиями передаёт крутящий момент, когда спецификация написана по сантехническому кодексу, требующему латунь, или когда рынок просто ждёт тяжести в руке. В рознице стран Персидского залива и Восточной Европы, например, тяжёлая ручка до сих пор воспринимается как признак качества; бороться с этим восприятием дороже, чем экономия на материале.',
       },
       { t: 'h2', text: '3. Вопрос покрытия' },
       {
@@ -153,7 +142,6 @@ export const BLOG_COPY = {
           'Этапы образцов и согласования до серийного производства',
         ],
       },
-      { t: 'h2', text: 'Вывод' },
       {
         t: 'p',
         text: 'Выбирайте ABS, когда ручка декоративная, важна форма и окно запуска короткое; выбирайте металл, когда этого требуют рынок или нормы. В любом случае защищает вас после отгрузки контейнера спецификация, а не название материала.',
@@ -184,17 +172,12 @@ export const BLOG_COPY = {
           ['Ferramental', 'Molde de injeção, rápido de usinar e revisar', 'Fundição sob pressão + usinagem, revisão mais lenta'],
           ['Mudança de cor', 'Novo molde ou etapa de pintura por variante', 'Normalmente troca de linha de galvanização ou PVD'],
           ['Reparabilidade', 'A peça é substituída, não regalvanizada', 'Em alguns casos pode ser repolida'],
-          ['Valor percebido', 'Menor em alguns showrooms', 'Maior em mercados tradicionais'],
         ],
       },
-      { t: 'h2', text: '2. Onde o ABS vence — e onde não' },
+      { t: 'h2', text: '2. Onde o ABS vence' },
       {
         t: 'p',
         text: 'O ABS vence quando a alça é uma interface estética, não estrutural: misturadores monocomando, alças de chuveiro, cursores de botão. Ali a carga é baixa, o formato é complexo e o acabamento é o que o comprador vê. O plástico também resolve os dois modos de falha que geram chamados de garantia em climas úmidos — ferrugem vazando na junta e bolhas na camada sobre a superfície fundida.',
-      },
-      {
-        t: 'p',
-        text: 'Escolha metal quando a alça transmite torque por décadas, quando a especificação é definida por um código de instalações que exige latão, ou quando o mercado simplesmente espera peso na mão. No varejo do Golfo e do Leste Europeu, por exemplo, uma alça pesada ainda é lida como qualidade; contrariar essa percepção custa mais em marketing do que o material economiza.',
       },
       { t: 'h2', text: '3. A questão da galvanização' },
       {
@@ -233,7 +216,6 @@ export const BLOG_COPY = {
           'Etapas de amostragem e aprovação antes da produção em massa',
         ],
       },
-      { t: 'h2', text: 'Conclusão' },
       {
         t: 'p',
         text: 'Especifique ABS quando a alça é estética, o formato importa e a janela de lançamento é curta; especifique metal quando o mercado ou a norma exigir. De um jeito ou de outro, o que protege você depois que o contêiner sai é a especificação — não o nome do material.',
@@ -264,17 +246,12 @@ export const BLOG_COPY = {
           ['टूलिंग', 'इंजेक्शन मोल्ड, बनाने और बदलने में तेज़', 'डाई कास्टिंग + मशीनिंग, बदलाव धीमा'],
           ['रंग परिवर्तन', 'प्रत्येक वैरिएंट के लिए नया मोल्ड या पेंट चरण', 'आमतौर पर प्लेटिंग या PVD लाइन बदलनी पड़ती है'],
           ['मरम्मत', 'हिस्सा बदला जाता है, दोबारा प्लेट नहीं', 'कुछ मामलों में दोबारा पॉलिश किया जा सकता है'],
-          ['अनुभूत मूल्य', 'कुछ शोरूम में कम', 'पारंपरिक बाज़ारों में अधिक'],
         ],
       },
-      { t: 'h2', text: '2. ABS कहाँ जीतता है — और कहाँ नहीं' },
+      { t: 'h2', text: '2. ABS कहाँ जीतता है' },
       {
         t: 'p',
         text: 'ABS तब जीतता है जब हैंडल एक सौंदर्य इंटरफ़ेस हो, संरचनात्मक हिस्सा नहीं: सिंगल-लीवर मिक्सर, शॉवर हैंडल, पुश-बटन स्लाइडर। वहाँ भार कम होता है, आकृति जटिल होती है, और खरीदार जो देखता है वह फ़िनिश है। प्लास्टिक उन दो विफलताओं को भी हल करता है जो नम जलवायु में वारंटी दावे पैदा करती हैं — जोड़ पर जंग और ढलाई की सतह पर प्लेटिंग में छाले।',
-      },
-      {
-        t: 'p',
-        text: 'धातु तब चुनें जब हैंडल दशकों तक टॉर्क सहता हो, जब विनिर्देश किसी प्लंबिंग कोड में पीतल का नाम लेता हो, या जब बाज़ार हाथ में वज़न की अपेक्षा करता हो। उदाहरण के लिए खाड़ी और पूर्वी यूरोप की रिटेल में भारी हैंडल को आज भी गुणवत्ता माना जाता है; इस धारणा से लड़ना सामग्री की बचत से अधिक मार्केटिंग खर्च कराता है।',
       },
       { t: 'h2', text: '3. प्लेटिंग का सवाल' },
       {
@@ -313,7 +290,6 @@ export const BLOG_COPY = {
           'मास प्रोडक्शन से पहले सैंपलिंग और अप्रूवल गेट',
         ],
       },
-      { t: 'h2', text: 'निष्कर्ष' },
       {
         t: 'p',
         text: 'ABS तब चुनें जब हैंडल सौंदर्यात्मक हो, आकृति मायने रखे और लॉन्च विंडो छोटी हो; धातु तब चुनें जब बाज़ार या मानक माँगे। दोनों ही स्थिति में कंटेनर रवाना होने के बाद आपकी रक्षा विनिर्देश करता है, सामग्री का नाम नहीं।',
@@ -344,17 +320,12 @@ export const BLOG_COPY = {
           ['Khuôn mẫu', 'Khuôn ép phun, làm và sửa nhanh', 'Đúc áp lực + gia công cắt gọt, sửa chậm hơn'],
           ['Đổi màu', 'Khuôn mới hoặc công đoạn sơn cho mỗi biến thể', 'Thường phải đổi dây chuyền mạ hoặc PVD'],
           ['Khả năng sửa chữa', 'Thay chi tiết, không mạ lại', 'Một số trường hợp có thể đánh bóng lại'],
-          ['Giá trị cảm nhận', 'Thấp hơn trong một số showroom', 'Cao hơn ở thị trường truyền thống'],
         ],
       },
-      { t: 'h2', text: '2. ABS thắng ở đâu — và không ở đâu' },
+      { t: 'h2', text: '2. ABS thắng ở đâu' },
       {
         t: 'p',
         text: 'ABS thắng khi tay gạt là bề mặt trang trí chứ không phải kết cấu chịu lực: vòi một cần, tay gạt sen, nút nhấn trượt. Ở đó tải trọng thấp, hình dáng phức tạp và lớp hoàn thiện là thứ người mua nhìn thấy. Nhựa cũng giải quyết hai kiểu hỏng gây khiếu nại bảo hành ở khí hậu ẩm — gỉ loang ở đường ghép và lớp mạ phồng rộp trên bề mặt đúc.',
-      },
-      {
-        t: 'p',
-        text: 'Chọn kim loại khi tay gạt phải truyền mô-men xoắn hàng chục năm, khi tiêu chuẩn kỹ thuật được viết theo quy chuẩn cấp thoát nước yêu cầu đồng thau, hoặc khi thị trường đơn thuần kỳ vọng cầm nặng tay. Ví dụ ở bán lẻ Vùng Vịnh và Đông Âu, tay gạt nặng vẫn được coi là chất lượng; chống lại định kiến đó tốn chi phí tiếp thị hơn khoản tiết kiệm vật liệu.',
       },
       { t: 'h2', text: '3. Câu hỏi về lớp mạ' },
       {
@@ -393,7 +364,6 @@ export const BLOG_COPY = {
           'Các mốc làm mẫu và phê duyệt trước sản xuất hàng loạt',
         ],
       },
-      { t: 'h2', text: 'Kết luận' },
       {
         t: 'p',
         text: 'Chọn ABS khi tay gạt mang tính trang trí, hình dáng quan trọng và thời gian ra mắt ngắn; chọn kim loại khi thị trường hoặc quy chuẩn đòi hỏi. Dù theo hướng nào, thứ bảo vệ bạn sau khi container rời cảng là bản thông số kỹ thuật, không phải tên vật liệu.',
@@ -424,17 +394,12 @@ export const BLOG_COPY = {
           ['模具', '注塑模，开模和改模都快', '压铸加机加工，改模慢'],
           ['换色', '每个颜色需要新模具或增加喷涂工序', '通常要换电镀或 PVD 线'],
           ['可维修性', '整件更换，不做重新电镀', '部分情况可重新抛光'],
-          ['价值感', '在某些展厅场景偏低', '在传统市场偏高'],
         ],
       },
-      { t: 'h2', text: '2. ABS 赢在哪里，又输在哪里' },
+      { t: 'h2', text: '2. ABS 赢在哪里' },
       {
         t: 'p',
         text: '当手柄是外观件而不是结构件时，ABS 占优：单把混水阀、花洒手柄、按键滑块。这些部位受力小、造型复杂，买家看到的正是表面处理。塑料还解决了潮湿市场里最常见的两类质保索赔——接缝渗锈和铸造表面镀层起泡。',
-      },
-      {
-        t: 'p',
-        text: '当手柄需要几十年传递扭矩、当规范明确写黄铜、或者市场就是认“手上有分量”时，就选金属。例如海湾和东欧零售市场，厚重手柄至今仍被当作质量信号；扭转这种认知的营销成本，往往高于材料省下的钱。',
       },
       { t: 'h2', text: '3. 电镀的问题' },
       {
@@ -473,7 +438,6 @@ export const BLOG_COPY = {
           '量产前的打样与确认节点',
         ],
       },
-      { t: 'h2', text: '结论' },
       {
         t: 'p',
         text: '手柄是外观件、造型重要、上市窗口短，就选 ABS；市场或法规要求金属，就选金属。无论选哪种，装柜之后真正保护你的是规格书，而不是材料名称。',
