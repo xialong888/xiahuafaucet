@@ -16,7 +16,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['Spline', 'Ø 22–25 mm'],
-      ['MOQ', '5,000 pcs'],
+      ['MOQ', '2,000 pcs / 20 cartons'],
       ['CAD', '24 hours'],
       ['QC', '100% tested'],
     ],
@@ -27,7 +27,7 @@ export const PRODUCT_COPY = {
       ['Finish options', '9-class mirror chrome · matte black (anti-scratch electrophoretic) · gunmetal grey'],
       ['Spline / fitting', 'Quick-install shower head socket (Ø 22–25 mm) · custom drawing accepted'],
       ['Packaging', '5-layer double-wall export carton · OEM colour box · neutral polybag'],
-      ['MOQ', '5,000 pcs (plastic injection scale)'],
+      ['MOQ', '2,000 pcs / 20 cartons (plastic injection scale)'],
       ['Sampling', 'CAD / 3D drawing within 24 hours of requirement confirmation'],
       ['Quality control', '100% hydraulic & pneumatic leak test · salt-spray checked before packing'],
       ['Compliance', 'ISO 9001:2015 · Chinese national utility model patents'],
@@ -53,7 +53,7 @@ export const PRODUCT_COPY = {
       ],
       [
         'What is the minimum order?',
-        '5,000 pcs per model and finish for injection-scale production. Trial quantities can be discussed for stock colours.',
+        '2,000 pcs / 20 cartons per model and finish for injection-scale production. Trial quantities can be discussed for stock colours.',
       ],
       [
         'Are the designs protected?',
@@ -77,7 +77,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['Шлиц', 'Ø 22–25 мм'],
-      ['MOQ', '5 000 шт.'],
+      ['MOQ', '2 000 шт. / 20 коробов'],
       ['CAD', '24 часа'],
       ['QC', '100% контроль'],
     ],
@@ -88,7 +88,7 @@ export const PRODUCT_COPY = {
       ['Варианты покрытия', 'Зеркальный хром 9-го класса · матовый чёрный (электрофорез, устойчив к царапинам) · тёмно-серый gunmetal'],
       ['Шлиц / посадка', 'Быстросъёмное гнездо для душевой лейки (Ø 22–25 мм) · возможно изготовление по чертежу'],
       ['Упаковка', '5-слойный экспортный гофрокартон · цветная коробка OEM · нейтральный пакет'],
-      ['MOQ', '5 000 шт. (масштаб литья под давлением)'],
+      ['MOQ', '2 000 шт. / 20 коробов (масштаб литья под давлением)'],
       ['Образцы', 'CAD/3D-чертёж в течение 24 часов после подтверждения требований'],
       ['Контроль качества', '100% гидравлический и пневматический тест на герметичность · проверка солевым туманом перед упаковкой'],
       ['Соответствие', 'ISO 9001:2015 · патенты КНР на полезную модель'],
@@ -114,7 +114,7 @@ export const PRODUCT_COPY = {
       ],
       [
         'Каков минимальный заказ?',
-        '5 000 шт. на модель и покрытие для серийного литья. По складским цветам возможны пробные партии по согласованию.',
+        '2 000 шт. / 20 коробов на модель и покрытие для серийного литья. По складским цветам возможны пробные партии по согласованию.',
       ],
       [
         'Защищён ли дизайн?',
@@ -138,7 +138,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['Estrias', 'Ø 22–25 mm'],
-      ['MOQ', '5.000 pçs'],
+      ['MOQ', '2.000 pçs / 20 caixas'],
       ['CAD', '24 horas'],
       ['CQ', '100% testado'],
     ],
@@ -149,7 +149,7 @@ export const PRODUCT_COPY = {
       ['Opções de acabamento', 'Cromo espelhado classe 9 · preto fosco (eletroforese antirrisco) · cinza gunmetal'],
       ['Estrias / encaixe', 'Encaixe rápido para chuveiro (Ø 22–25 mm) · aceitamos desenho personalizado'],
       ['Embalagem', 'Cartão de exportação 5 camadas · caixa colorida OEM · saco neutro'],
-      ['MOQ', '5.000 pçs (escala de injeção plástica)'],
+      ['MOQ', '2.000 pçs / 20 caixas (escala de injeção plástica)'],
       ['Amostragem', 'Desenho CAD/3D em 24 horas após confirmação dos requisitos'],
       ['Controle de qualidade', 'Teste de vazamento hidráulico e pneumático 100% · verificação de névoa salina antes do embalamento'],
       ['Conformidade', 'ISO 9001:2015 · patentes chinesas de modelo de utilidade'],
@@ -175,7 +175,7 @@ export const PRODUCT_COPY = {
       ],
       [
         'Qual é o pedido mínimo?',
-        '5.000 pçs por modelo e acabamento para produção em escala de injeção. Quantidades de teste podem ser negociadas para cores em estoque.',
+        '2.000 pçs / 20 caixas por modelo e acabamento para produção em escala de injeção. Quantidades de teste podem ser negociadas para cores em estoque.',
       ],
       [
         'Os designs são protegidos?',
@@ -199,7 +199,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['स्प्लाइन', 'Ø 22–25 mm'],
-      ['MOQ', '5,000 pcs'],
+      ['MOQ', '2,000 pcs / 20 कार्टन'],
       ['CAD', '24 घंटे'],
       ['QC', '100% परीक्षण'],
     ],
@@ -210,7 +210,7 @@ export const PRODUCT_COPY = {
       ['फ़िनिश विकल्प', 'क्लास-9 मिरर क्रोम · मैट ब्लैक (स्क्रैच-रोधी इलेक्ट्रोफ़ोरेटिक) · गनमेटल ग्रे'],
       ['स्प्लाइन / फ़िटिंग', 'क्विक-इंस्टॉल शॉवर हेड सॉकेट (Ø 22–25 mm) · कस्टम ड्रॉइंग स्वीकार्य'],
       ['पैकेजिंग', '5-लेयर डबल-वॉल एक्सपोर्ट कार्टन · OEM रंगीन बॉक्स · न्यूट्रल पॉलीबैग'],
-      ['MOQ', '5,000 pcs (प्लास्टिक इंजेक्शन पैमाना)'],
+      ['MOQ', '2,000 pcs / 20 कार्टन (प्लास्टिक इंजेक्शन पैमाना)'],
       ['सैंपलिंग', 'आवश्यकता पुष्टि के 24 घंटे के भीतर CAD / 3D ड्रॉइंग'],
       ['गुणवत्ता नियंत्रण', '100% हाइड्रोलिक और न्यूमेटिक लीक टेस्ट · पैकिंग से पहले साल्ट-स्प्रे जाँच'],
       ['अनुपालन', 'ISO 9001:2015 · चीनी राष्ट्रीय यूटिलिटी मॉडल पेटेंट'],
@@ -236,7 +236,7 @@ export const PRODUCT_COPY = {
       ],
       [
         'न्यूनतम ऑर्डर कितना है?',
-        'इंजेक्शन-स्तर उत्पादन के लिए प्रति मॉडल और फ़िनिश 5,000 pcs। स्टॉक रंगों के लिए परीक्षण मात्रा पर चर्चा की जा सकती है।',
+        'इंजेक्शन-स्तर उत्पादन के लिए प्रति मॉडल और फ़िनिश 2,000 pcs / 20 कार्टन। स्टॉक रंगों के लिए परीक्षण मात्रा पर चर्चा की जा सकती है।',
       ],
       [
         'क्या डिज़ाइन सुरक्षित हैं?',
@@ -260,7 +260,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['Rãnh khía', 'Ø 22–25 mm'],
-      ['MOQ', '5.000 pcs'],
+      ['MOQ', '2.000 pcs / 20 thùng'],
       ['CAD', '24 giờ'],
       ['QC', 'Kiểm tra 100%'],
     ],
@@ -271,7 +271,7 @@ export const PRODUCT_COPY = {
       ['Lớp hoàn thiện', 'Chrome gương cấp 9 · đen mờ (điện di chống xước) · xám gunmetal'],
       ['Rãnh / khớp nối', 'Ổ cắm sen lắp nhanh (Ø 22–25 mm) · nhận làm theo bản vẽ riêng'],
       ['Đóng gói', 'Thùng carton xuất khẩu 5 lớp · hộp màu OEM · túi PE trung tính'],
-      ['MOQ', '5.000 pcs (quy mô ép phun nhựa)'],
+      ['MOQ', '2.000 pcs / 20 thùng (quy mô ép phun nhựa)'],
       ['Làm mẫu', 'Bản vẽ CAD/3D trong 24 giờ sau khi xác nhận yêu cầu'],
       ['Kiểm soát chất lượng', 'Kiểm tra rò rỉ thủy lực và khí nén 100% · kiểm tra phun muối trước khi đóng gói'],
       ['Tiêu chuẩn', 'ISO 9001:2015 · bằng giải pháp hữu ích quốc gia Trung Quốc'],
@@ -297,7 +297,7 @@ export const PRODUCT_COPY = {
       ],
       [
         'Đơn hàng tối thiểu là bao nhiêu?',
-        '5.000 pcs cho mỗi mã và lớp hoàn thiện đối với sản xuất ép phun hàng loạt. Số lượng dùng thử có thể thương lượng với màu có sẵn.',
+        '2.000 pcs / 20 thùng cho mỗi mã và lớp hoàn thiện đối với sản xuất ép phun hàng loạt. Số lượng dùng thử có thể thương lượng với màu có sẵn.',
       ],
       [
         'Thiết kế có được bảo hộ không?',
@@ -321,7 +321,7 @@ export const PRODUCT_COPY = {
     ],
     stats: [
       ['花键', 'Ø 22–25 mm'],
-      ['起订量', '5,000 件'],
+      ['起订量', '2,000 件 / 20 箱'],
       ['CAD', '24 小时'],
       ['质检', '100% 检测'],
     ],
@@ -332,7 +332,7 @@ export const PRODUCT_COPY = {
       ['表面处理', '9 级镜面铬 · 哑光黑（电泳防刮）· 枪灰色'],
       ['花键 / 接口', '快装花洒插座（Ø 22–25 mm）· 可按图定制'],
       ['包装', '五层双瓦楞出口纸箱 · OEM 彩盒 · 中性塑料袋'],
-      ['起订量', '5,000 件（注塑量产规模）'],
+      ['起订量', '2,000 件 / 20 箱（注塑量产规模）'],
       ['打样', '需求确认后 24 小时内出 CAD / 3D 图纸'],
       ['质量控制', '100% 水压与气压检漏 · 包装前盐雾抽检'],
       ['合规', 'ISO 9001:2015 · 中国国家实用新型专利'],
@@ -355,7 +355,7 @@ export const PRODUCT_COPY = {
         'ABS 可以做哪些表面处理？',
         '该平台的标配工艺是镜面铬（9 级电镀）、防刮电泳哑光黑和枪灰色。',
       ],
-      ['最小起订量是多少？', '量产注塑每型号每表面 5,000 件。现货颜色可协商试单数量。'],
+      ['最小起订量是多少？', '量产注塑每型号每表面 2,000 件 / 20 箱。现货颜色可协商试单数量。'],
       [
         '设计有保护吗？',
         '手柄外观拥有 SIPO/CNIPA 颁发的中国国家实用新型专利，可保障买家向第三国市场出口。',
