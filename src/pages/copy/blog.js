@@ -53,7 +53,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS wins when the handle is a cosmetic interface, not a structural one: single-lever mixers, shower handles, push-button sliders. There the load is low, the shape is complex, and the finish is what the buyer sees. Plastic also solves the two failure modes that generate warranty claims in humid markets — rust bleeding at the seam and plating blistering over a cast surface."
+        "text": "ABS wins when the handle is a cosmetic interface, not a structural one: single-lever mixers, shower handles, push-button sliders. There the load is low, the shape is complex, and the finish is what the buyer sees. ABS plastic also solves the most common surface corrosion and water-seepage problems in humid environments — we use high-spec ultrasonic sealing that fixes the issue in the product itself."
       },
       {
         "t": "h2",
@@ -61,7 +61,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "On ABS, the plating is applied over an etched and copper-primed surface. Two variables decide whether it survives a salt-spray test: the adhesion pre-treatment and the thickness of the copper layer under the chrome. A supplier quoting \"chrome finish\" without stating adhesion class or salt-spray hours has not told you anything useful. Ask for the test report, and ask what happens at 24 h and 48 h neutral salt spray."
+        "text": "On ABS, the plating is applied over an etched and copper-primed surface. Two variables decide whether it survives a salt-spray test: the adhesion pre-treatment and the thickness of the copper layer under the chrome. A supplier quoting \"chrome finish\" without stating adhesion class or salt-spray hours has not told you anything useful. Test reports show that ABS handles can pass 24-hour and 48-hour acidic salt-spray tests."
       },
       {
         "t": "p",
@@ -151,7 +151,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS выигрывает, когда ручка — это декоративный элемент, а не силовая деталь: однорычажные смесители, душевые ручки, кнопочные ползунки. Нагрузка там невелика, форма сложная, а покупатель видит именно покрытие. Пластик также решает две причины гарантийных обращений во влажном климате — ржавчину по шву и вспучивание покрытия над литой поверхностью."
+        "text": "ABS выигрывает, когда ручка — это декоративный элемент, а не силовая деталь: однорычажные смесители, душевые ручки, кнопочные ползунки. Нагрузка там невелика, форма сложная, а покупатель видит именно покрытие. ABS-пластик также решает самые частые проблемы влажного климата — коррозию поверхности и протечки: мы применяем высокоточную ультразвуковую сварку и устраняем причину в самом изделии."
       },
       {
         "t": "h2",
@@ -159,7 +159,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "На ABS покрытие наносится на травлёную поверхность с медной подслойкой. Стойкость в солевом тумане определяют две переменные: адгезионная подготовка и толщина медного слоя под хромом. Поставщик, который пишет «хромовое покрытие» без класса адгезии и часов солевого тумана, не сказал вам ничего полезного. Запросите протокол испытаний и уточните, что происходит через 24 и 48 часов нейтрального солевого тумана."
+        "text": "На ABS покрытие наносится на травлёную поверхность с медной подслойкой. Стойкость в солевом тумане определяют две переменные: адгезионная подготовка и толщина медного слоя под хромом. Поставщик, который пишет «хромовое покрытие» без класса адгезии и часов солевого тумана, не сказал вам ничего полезного. Протоколы испытаний показывают, что ABS-ручки выдерживают 24 и 48 часов кислотного солевого тумана."
       },
       {
         "t": "p",
@@ -249,7 +249,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "O ABS vence quando a alça é uma interface estética, não estrutural: misturadores monocomando, alças de chuveiro, cursores de botão. Ali a carga é baixa, o formato é complexo e o acabamento é o que o comprador vê. O plástico também resolve os dois modos de falha que geram chamados de garantia em climas úmidos — ferrugem vazando na junta e bolhas na camada sobre a superfície fundida."
+        "text": "O ABS vence quando a alça é uma interface estética, não estrutural: misturadores monocomando, alças de chuveiro, cursores de botão. Ali a carga é baixa, o formato é complexo e o acabamento é o que o comprador vê. O plástico ABS também resolve os problemas mais comuns em ambientes úmidos — corrosão superficial e infiltração de água: usamos vedação ultrassônica de alta especificação, resolvendo a questão no próprio produto."
       },
       {
         "t": "h2",
@@ -257,7 +257,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "No ABS, a camada é aplicada sobre uma superfície atacada e com base de cobre. Duas variáveis decidem se ela sobrevive ao ensaio de névoa salina: o pré-tratamento de aderência e a espessura da camada de cobre sob o cromo. Um fornecedor que cita \"acabamento cromado\" sem informar classe de aderência ou horas de névoa salina não disse nada de útil. Peça o relatório de ensaio e pergunte o que acontece em 24 h e 48 h de névoa salina neutra."
+        "text": "No ABS, a camada é aplicada sobre uma superfície atacada e com base de cobre. Duas variáveis decidem se ela sobrevive ao ensaio de névoa salina: o pré-tratamento de aderência e a espessura da camada de cobre sob o cromo. Um fornecedor que cita \"acabamento cromado\" sem informar classe de aderência ou horas de névoa salina não disse nada de útil. Os relatórios de ensaio mostram que as alças ABS podem atingir 24 e 48 horas de névoa salina ácida."
       },
       {
         "t": "p",
@@ -347,7 +347,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS तब जीतता है जब हैंडल एक सौंदर्य इंटरफ़ेस हो, संरचनात्मक हिस्सा नहीं: सिंगल-लीवर मिक्सर, शॉवर हैंडल, पुश-बटन स्लाइडर। वहाँ भार कम होता है, आकृति जटिल होती है, और खरीदार जो देखता है वह फ़िनिश है। प्लास्टिक उन दो विफलताओं को भी हल करता है जो नम जलवायु में वारंटी दावे पैदा करती हैं — जोड़ पर जंग और ढलाई की सतह पर प्लेटिंग में छाले।"
+        "text": "ABS तब जीतता है जब हैंडल एक सौंदर्य इंटरफ़ेस हो, संरचनात्मक हिस्सा नहीं: सिंगल-लीवर मिक्सर, शॉवर हैंडल, पुश-बटन स्लाइडर। वहाँ भार कम होता है, आकृति जटिल होती है, और खरीदार जो देखता है वह फ़िनिश है। ABS प्लास्टिक नम परिस्थितियों की सबसे आम समस्याओं — सतही संक्षारण और पानी रिसने — को भी हल करता है: हम उच्च-स्तरीय अल्ट्रासोनिक सीलिंग का उपयोग करते हैं, जिससे समस्या उत्पाद में ही हल हो जाती है।"
       },
       {
         "t": "h2",
@@ -355,7 +355,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS पर प्लेटिंग एच्ड सतह और तांबे की प्राइमर परत पर लगाई जाती है। साल्ट-स्प्रे परीक्षण में टिकना दो चरों पर निर्भर करता है: आसंजन पूर्व-उपचार और क्रोम के नीचे तांबे की परत की मोटाई। जो आपूर्तिकर्ता आसंजन श्रेणी या साल्ट-स्प्रे घंटे बताए बिना \"क्रोम फ़िनिश\" कहता है, उसने कोई उपयोगी जानकारी नहीं दी। परीक्षण रिपोर्ट माँगें और पूछें कि 24 घंटे और 48 घंटे तटस्थ साल्ट स्प्रे में क्या होता है।"
+        "text": "ABS पर प्लेटिंग एच्ड सतह और तांबे की प्राइमर परत पर लगाई जाती है। साल्ट-स्प्रे परीक्षण में टिकना दो चरों पर निर्भर करता है: आसंजन पूर्व-उपचार और क्रोम के नीचे तांबे की परत की मोटाई। जो आपूर्तिकर्ता आसंजन श्रेणी या साल्ट-स्प्रे घंटे बताए बिना \"क्रोम फ़िनिश\" कहता है, उसने कोई उपयोगी जानकारी नहीं दी। परीक्षण रिपोर्ट दिखाती हैं कि ABS हैंडल 24 घंटे और 48 घंटे का एसिडिक साल्ट स्प्रे परीक्षण पास कर सकते हैं।"
       },
       {
         "t": "p",
@@ -445,7 +445,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS thắng khi tay gạt là bề mặt trang trí chứ không phải kết cấu chịu lực: vòi một cần, tay gạt sen, nút nhấn trượt. Ở đó tải trọng thấp, hình dáng phức tạp và lớp hoàn thiện là thứ người mua nhìn thấy. Nhựa cũng giải quyết hai kiểu hỏng gây khiếu nại bảo hành ở khí hậu ẩm — gỉ loang ở đường ghép và lớp mạ phồng rộp trên bề mặt đúc."
+        "text": "ABS thắng khi tay gạt là bề mặt trang trí chứ không phải kết cấu chịu lực: vòi một cần, tay gạt sen, nút nhấn trượt. Ở đó tải trọng thấp, hình dáng phức tạp và lớp hoàn thiện là thứ người mua nhìn thấy. Nhựa ABS còn giải quyết các vấn đề phổ biến nhất trong môi trường ẩm — ăn mòn bề mặt và thấm nước: chúng tôi dùng công nghệ hàn siêu âm tiêu chuẩn cao, giải quyết vấn đề ngay từ sản phẩm."
       },
       {
         "t": "h2",
@@ -453,7 +453,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "Trên ABS, lớp mạ được phủ lên bề mặt đã xử lý xước và có lớp đồng lót. Hai yếu tố quyết định khả năng chịu thử nghiệm phun muối: xử lý tăng độ bám và độ dày lớp đồng dưới lớp crôm. Nhà cung cấp chỉ nói \"hoàn thiện crôm\" mà không nêu cấp độ bám dính hay số giờ phun muối thì chưa nói điều gì hữu ích. Hãy yêu cầu báo cáo thử nghiệm và hỏi điều gì xảy ra ở 24 giờ và 48 giờ phun muối trung tính."
+        "text": "Trên ABS, lớp mạ được phủ lên bề mặt đã xử lý xước và có lớp đồng lót. Hai yếu tố quyết định khả năng chịu thử nghiệm phun muối: xử lý tăng độ bám và độ dày lớp đồng dưới lớp crôm. Nhà cung cấp chỉ nói \"hoàn thiện crôm\" mà không nêu cấp độ bám dính hay số giờ phun muối thì chưa nói điều gì hữu ích. Báo cáo thử nghiệm cho thấy tay gạt ABS có thể đạt 24 giờ và 48 giờ thử nghiệm phun muối axit."
       },
       {
         "t": "p",
@@ -543,7 +543,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "当手柄是外观件而不是结构件时，ABS 占优：单把混水阀、花洒手柄、按键滑块。这些部位受力小、造型复杂，买家看到的正是表面处理。塑料还解决了潮湿市场里最常见的两类质保索赔——接缝渗锈和铸造表面镀层起泡。"
+        "text": "当手柄是外观件而不是结构件时，ABS 占优：单把混水阀、花洒手柄、按键滑块。这些部位受力小、造型复杂，买家看到的正是表面处理。塑料 ABS 还解决了潮湿环境下最常见的表面腐蚀和渗水问题——我们采用高规格超声波密封，从产品本身解决问题。"
       },
       {
         "t": "h2",
@@ -551,7 +551,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "p",
-        "text": "ABS 的电镀层做在粗化并预镀铜的表面上。能否通过盐雾测试取决于两个变量：镀前处理的附着力，以及铬层下面铜层的厚度。供应商只说“镀铬”而不给附着力等级或盐雾小时数，等于什么都没说。要索要测试报告，并问清楚中性盐雾 24 小时和 48 小时的结果。"
+        "text": "ABS 的电镀层做在粗化并预镀铜的表面上。能否通过盐雾测试取决于两个变量：镀前处理的附着力，以及铬层下面铜层的厚度。供应商只说“镀铬”而不给附着力等级或盐雾小时数，等于什么都没说。检测报告显示，ABS 手把可以做到酸性盐雾测试 24 小时和 48 小时。"
       },
       {
         "t": "p",
