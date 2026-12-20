@@ -69,7 +69,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. Landed cost, not unit price"
+        "text": "4. Landed cost, not unit price"
       },
       {
         "t": "p",
@@ -77,7 +77,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. A practical specification checklist"
+        "text": "5. A practical specification checklist"
       },
       {
         "t": "list",
@@ -167,7 +167,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. Себестоимость с доставкой, а не цена за штуку"
+        "text": "4. Себестоимость с доставкой, а не цена за штуку"
       },
       {
         "t": "p",
@@ -175,7 +175,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. Практический чек-лист спецификации"
+        "text": "5. Практический чек-лист спецификации"
       },
       {
         "t": "list",
@@ -265,7 +265,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. Custo desembarcado, não preço unitário"
+        "text": "4. Custo desembarcado, não preço unitário"
       },
       {
         "t": "p",
@@ -273,7 +273,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. Checklist prático de especificação"
+        "text": "5. Checklist prático de especificação"
       },
       {
         "t": "list",
@@ -363,7 +363,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. लैंडेड लागत, यूनिट प्राइस नहीं"
+        "text": "4. लैंडेड लागत, यूनिट प्राइस नहीं"
       },
       {
         "t": "p",
@@ -371,7 +371,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. व्यावहारिक विनिर्देश चेकलिस्ट"
+        "text": "5. व्यावहारिक विनिर्देश चेकलिस्ट"
       },
       {
         "t": "list",
@@ -461,7 +461,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. Chi phí về tay, không phải giá đơn vị"
+        "text": "4. Chi phí về tay, không phải giá đơn vị"
       },
       {
         "t": "p",
@@ -469,7 +469,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. Danh mục kiểm tra thông số thực tế"
+        "text": "5. Danh mục kiểm tra thông số thực tế"
       },
       {
         "t": "list",
@@ -559,7 +559,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "5. 看到岸成本，而不是单价"
+        "text": "4. 看到岸成本，而不是单价"
       },
       {
         "t": "p",
@@ -567,7 +567,7 @@ export const BLOG_COPY = {
       },
       {
         "t": "h2",
-        "text": "6. 一份实用的规格清单"
+        "text": "5. 一份实用的规格清单"
       },
       {
         "t": "list",
