@@ -5,9 +5,9 @@ export const SOCKET_COPY = {
     eyebrow: 'Core product',
     h1: 'Quick-Install Shower Bracket Socket — XH-BRFC-303',
     intro:
-      'The XH-BRFC-303 is a quick-install shower bracket socket built on a patented snap-in mechanism (ZL 2016 2 0363475.1). It mounts without taking the shower pipe apart, holds standard handheld shower heads firmly without wobble, and comes off easily for cleaning.',
+      'The XH-BRFC-303 is a quick-install shower bracket socket built on a patented snap-in mechanism (ZL 2016 2 0363475.1). Installation requires removing the shower pipe first; the socket then mounts quickly and holds standard handheld shower heads firmly without wobble.',
     bullets: [
-      'Patented quick-install mechanism — no need to disassemble the shower pipe',
+      'Patented quick-install socket — fast mounting once the shower pipe is removed',
       'Fits standard handheld shower heads',
       'Silicone socket insert grips the shower head firmly',
       'Dual-tone minimalist finish: pure white / slate grey',
@@ -23,7 +23,7 @@ export const SOCKET_COPY = {
     specs: [
       ['Model', 'XH-BRFC-303'],
       ['Product type', 'Quick-install shower bracket socket'],
-      ['Mounting', 'Patented quick snap-in, no need to remove the shower pipe'],
+      ['Mounting', 'Patented quick snap-in; the shower pipe must be removed for installation'],
       ['Material', 'ABS'],
       ['Finish options', 'Pure white / slate grey dual-tone'],
       ['Socket insert', 'Silicone damping insert'],
@@ -42,7 +42,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         'Does installation require removing the shower pipe?',
-        'No. The quick-install mechanism is designed to mount without disassembling the existing shower pipe.',
+        'Yes. The shower pipe has to be removed first; the socket then mounts quickly with the patented snap-in mechanism.',
       ],
       [
         'Which shower heads does it hold?',
@@ -65,9 +65,9 @@ export const SOCKET_COPY = {
     eyebrow: 'Основной продукт',
     h1: 'Быстроустанавливаемый настенный держатель для душа — XH-BRFC-303',
     intro:
-      'XH-BRFC-303 — настенный держатель (гнездо) для душа с запатентованным механизмом быстрой установки (ZL 2016 2 0363475.1). Монтируется без разборки душевой трубы, надёжно держит стандартные ручные лейки без люфта и легко снимается для чистки.',
+      'XH-BRFC-303 — настенный держатель (гнездо) для душа с запатентованным механизмом быстрой установки (ZL 2016 2 0363475.1). Для установки нужно снять душевую трубу; затем гнездо быстро монтируется и надёжно держит стандартные ручные лейки без люфта.',
     bullets: [
-      'Запатентованный механизм быстрой установки — без разборки душевой трубы',
+      'Запатентованное быстроустанавливаемое гнездо — быстрый монтаж после снятия душевой трубы',
       'Подходит для стандартных ручных душевых леек',
       'Силиконовая вставка в гнезде надёжно держит лейку',
       'Минималистичный двухцветный дизайн: чисто-белый / серый графит',
@@ -83,7 +83,7 @@ export const SOCKET_COPY = {
     specs: [
       ['Модель', 'XH-BRFC-303'],
       ['Тип', 'Быстроустанавливаемое гнездо для душевого держателя'],
-      ['Монтаж', 'Запатентованный быстрый защёлк, без снятия душевой трубы'],
+      ['Монтаж', 'Запатентованный быстрый защёлк; для установки душевую трубу необходимо снять'],
       ['Материал', 'ABS'],
       ['Варианты покрытия', 'Двухцветное: чисто-белый / серый графит'],
       ['Вставка гнезда', 'Силиконовая демпфирующая вставка'],
@@ -102,7 +102,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         'Нужно ли снимать душевую трубу при установке?',
-        'Нет. Механизм быстрой установки рассчитан на монтаж без разборки существующей душевой трубы.',
+        'Да. Сначала необходимо снять душевую трубу; затем гнездо быстро фиксируется запатентованным защёлкивающим механизмом.',
       ],
       [
         'Какие лейки оно держит?',
@@ -125,9 +125,9 @@ export const SOCKET_COPY = {
     eyebrow: 'Produto principal',
     h1: 'Soquete de suporte de chuveiro de instalação rápida — XH-BRFC-303',
     intro:
-      'O XH-BRFC-303 é um soquete de suporte de chuveiro com mecanismo patenteado de encaixe rápido (ZL 2016 2 0363475.1). Instala-se sem desmontar o tubo do chuveiro, segura duchas manuais padrão com firmeza e sai facilmente para limpeza.',
+      'O XH-BRFC-303 é um soquete de suporte de chuveiro com mecanismo patenteado de encaixe rápido (ZL 2016 2 0363475.1). A instalação exige remover o tubo do chuveiro primeiro; em seguida, o soquete é montado rapidamente e segura duchas manuais padrão com firmeza.',
     bullets: [
-      'Mecanismo patenteado de instalação rápida — sem desmontar o tubo do chuveiro',
+      'Soquete de instalação rápida patenteado — montagem rápida após remover o tubo do chuveiro',
       'Compatível com duchas manuais padrão',
       'Encaixe interno de silicone fixa a ducha com firmeza',
       'Design minimalista bicolor: branco puro / cinza ardósia',
@@ -143,7 +143,7 @@ export const SOCKET_COPY = {
     specs: [
       ['Modelo', 'XH-BRFC-303'],
       ['Tipo', 'Soquete de suporte de chuveiro de instalação rápida'],
-      ['Instalação', 'Encaixe rápido patenteado, sem remover o tubo do chuveiro'],
+      ['Instalação', 'Encaixe rápido patenteado; é necessário remover o tubo do chuveiro para instalar'],
       ['Material', 'ABS'],
       ['Acabamentos', 'Bicolor branco puro / cinza ardósia'],
       ['Encaixe interno', 'Inserção de silicone com amortecimento'],
@@ -162,7 +162,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         'A instalação exige remover o tubo do chuveiro?',
-        'Não. O mecanismo quick-install foi projetado para montar sem desmontar o tubo existente.',
+        'Sim. É necessário remover o tubo do chuveiro primeiro; depois o soquete é montado rapidamente com o encaixe patenteado.',
       ],
       [
         'Quais duchas ele segura?',
@@ -185,9 +185,9 @@ export const SOCKET_COPY = {
     eyebrow: 'मुख्य उत्पाद',
     h1: 'क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट — XH-BRFC-303',
     intro:
-      'XH-BRFC-303 एक क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट है, जो पेटेंटेड स्नैप-इन तंत्र (ZL 2016 2 0363475.1) पर आधारित है। इसे शावर पाइप खोले बिना लगाया जा सकता है; यह मानक हैंडहेल्ड शावर हेड को मजबूती से पकड़ता है और सफाई के लिए आसानी से खुल जाता है।',
+      'XH-BRFC-303 एक क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट है, जो पेटेंटेड स्नैप-इन तंत्र (ZL 2016 2 0363475.1) पर आधारित है। इंस्टॉलेशन के लिए शावर पाइप को पहले हटाना होता है; इसके बाद सॉकेट जल्दी लग जाता है और मानक हैंडहेल्ड शावर हेड को मजबूती से पकड़ता है।',
     bullets: [
-      'पेटेंटेड क्विक-इंस्टॉल तंत्र — शावर पाइप हटाने की ज़रूरत नहीं',
+      'पेटेंटेड क्विक-इंस्टॉल सॉकेट — शावर पाइप हटाने के बाद तेज़ी से लगता है',
       'मानक हैंडहेल्ड शावर हेड के लिए उपयुक्त',
       'सिलिकॉन सॉकेट इंसर्ट शावर हेड को मजबूती से पकड़ता है',
       'डुअल-टोन मिनिमलिस्ट फ़िनिश: प्योर व्हाइट / स्लेट ग्रे',
@@ -203,7 +203,7 @@ export const SOCKET_COPY = {
     specs: [
       ['मॉडल', 'XH-BRFC-303'],
       ['प्रकार', 'क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट'],
-      ['इंस्टॉलेशन', 'पेटेंटेड क्विक स्नैप-इन, शावर पाइप खोले बिना'],
+      ['इंस्टॉलेशन', 'पेटेंटेड क्विक स्नैप-इन; इंस्टॉलेशन के लिए शावर पाइप हटाना आवश्यक है'],
       ['सामग्री', 'ABS'],
       ['फ़िनिश विकल्प', 'प्योर व्हाइट / स्लेट ग्रे डुअल-टोन'],
       ['सॉकेट इंसर्ट', 'सिलिकॉन डैम्पिंग इंसर्ट'],
@@ -222,7 +222,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         'क्या इंस्टॉलेशन के लिए शावर पाइप खोलना पड़ता है?',
-        'नहीं। क्विक-इंस्टॉल तंत्र मौजूदा शावर पाइप खोले बिना लगाने के लिए बनाया गया है।',
+        'हाँ। पहले शावर पाइप हटाना होता है; फिर सॉकेट पेटेंटेड स्नैप-इन तंत्र से जल्दी लग जाता है।',
       ],
       [
         'यह किन शावर हेड के लिए है?',
@@ -245,9 +245,9 @@ export const SOCKET_COPY = {
     eyebrow: 'Sản phẩm chủ lực',
     h1: 'Ổ cắm khung đỡ sen lắp nhanh — XH-BRFC-303',
     intro:
-      'XH-BRFC-303 là ổ cắm khung đỡ sen lắp nhanh với cơ cấu bấm khóa được cấp bằng (ZL 2016 2 0363475.1). Lắp đặt không cần tháo ống sen, giữ sen cầm tay tiêu chuẩn chắc chắn, không lỏng và tháo ra dễ dàng để vệ sinh.',
+      'XH-BRFC-303 là ổ cắm khung đỡ sen lắp nhanh với cơ cấu bấm khóa được cấp bằng (ZL 2016 2 0363475.1). Khi lắp đặt cần tháo ống sen trước; sau đó ổ cắm được gắn nhanh và giữ sen cầm tay tiêu chuẩn chắc chắn, không lỏng.',
     bullets: [
-      'Cơ cấu lắp nhanh được cấp bằng — không cần tháo ống sen',
+      'Ổ cắm lắp nhanh được cấp bằng — lắp nhanh sau khi tháo ống sen',
       'Phù hợp sen cầm tay tiêu chuẩn',
       'Ổ silicon bên trong giữ sen chắc chắn',
       'Thiết kế tối giản hai tông: trắng tinh / xám đá',
@@ -263,7 +263,7 @@ export const SOCKET_COPY = {
     specs: [
       ['Mã', 'XH-BRFC-303'],
       ['Loại', 'Ổ cắm khung đỡ sen lắp nhanh'],
-      ['Lắp đặt', 'Bấm khóa nhanh có bằng, không cần tháo ống sen'],
+      ['Lắp đặt', 'Bấm khóa nhanh có bằng; cần tháo ống sen khi lắp đặt'],
       ['Vật liệu', 'ABS'],
       ['Bề mặt', 'Hai tông: trắng tinh / xám đá'],
       ['Ổ cắm', 'Đệm silicon giảm chấn'],
@@ -282,7 +282,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         'Lắp đặt có cần tháo ống sen không?',
-        'Không. Cơ cấu lắp nhanh được thiết kế để gắn mà không tháo ống sen hiện có.',
+        'Có. Cần tháo ống sen trước, sau đó ổ cắm được gắn nhanh bằng cơ cấu bấm khóa có bằng.',
       ],
       [
         'Ổ cắm giữ được loại sen nào?',
@@ -305,9 +305,9 @@ export const SOCKET_COPY = {
     eyebrow: '核心产品',
     h1: '快装花洒插座 — XH-BRFC-303',
     intro:
-      'XH-BRFC-303 采用国家实用新型专利的快捷卡入结构（ZL 2016 2 0363475.1）。免拆管即可安装，牢固承托标准手持花洒、不晃动，拆装方便，日常清理更省事。',
+      'XH-BRFC-303 采用国家实用新型专利的快捷卡入结构（ZL 2016 2 0363475.1）。安装时需先拆下花洒淋浴管，再将插座快速卡入固定，牢固承托标准手持花洒、不晃动。',
     bullets: [
-      '专利快装结构，无需拆管',
+      '专利快装结构，拆下淋浴管后快速安装',
       '适配标准手持花洒',
       '内部硅胶插口，夹持牢固',
       '双色极简外观：优雅纯白 / 雅致灰',
@@ -323,7 +323,7 @@ export const SOCKET_COPY = {
     specs: [
       ['型号', 'XH-BRFC-303'],
       ['产品类型', '快装花洒插座'],
-      ['安装方式', '专利快捷卡入，无需拆卸花洒管'],
+      ['安装方式', '专利快捷卡入，安装时需先拆卸花洒淋浴管'],
       ['材质', 'ABS'],
       ['表面颜色', '纯白 / 雅致灰 双色'],
       ['插口内衬', '硅胶阻尼插口'],
@@ -342,7 +342,7 @@ export const SOCKET_COPY = {
     faqs: [
       [
         '安装需要拆花洒管吗？',
-        '不需要。快装结构专为免拆现有花洒管而设计。',
+        '需要。安装时须先拆下花洒淋浴管，再通过专利快捷卡入结构将插座快速装好。',
       ],
       [
         '适配哪些花洒？',
