@@ -21,7 +21,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "Criterion",
-          "ABS (engineering plastic)",
+          "ABS",
           "Brass / zinc alloy"
         ],
         "rows": [
@@ -119,7 +119,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "Критерий",
-          "ABS (инженерный пластик)",
+          "ABS",
           "Латунь / цинковый сплав"
         ],
         "rows": [
@@ -217,7 +217,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "Critério",
-          "ABS (plástico de engenharia)",
+          "ABS",
           "Latão / liga de zinco"
         ],
         "rows": [
@@ -315,7 +315,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "मानदंड",
-          "ABS (इंजीनियरिंग प्लास्टिक)",
+          "ABS",
           "पीतल / जस्ता मिश्र"
         ],
         "rows": [
@@ -413,7 +413,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "Tiêu chí",
-          "ABS (nhựa kỹ thuật)",
+          "ABS",
           "Đồng thau / hợp kim kẽm"
         ],
         "rows": [
@@ -511,7 +511,7 @@ export const BLOG_COPY = {
         "t": "table",
         "head": [
           "对比项",
-          "ABS（工程塑料）",
+          "ABS",
           "黄铜 / 锌合金"
         ],
         "rows": [
