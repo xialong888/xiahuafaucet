@@ -3,6 +3,9 @@ import { createRoot } from 'react-dom/client';
 import RfqBlock from './components/RfqBlock';
 import ProductABSHandles from './pages/ProductABSHandles';
 import BlogABSvsBrass from './pages/BlogABSvsBrass';
+import ProductLinePage from './pages/ProductLinePage';
+import { SLIDER_COPY } from './pages/copy/sliders';
+import { SOCKET_COPY } from './pages/copy/socket';
 import NotFound from './pages/NotFound';
 import { bindGlobalTracking, initAnalytics, track } from './lib/analytics';
 import { BRAND } from './lib/site';
@@ -1223,26 +1226,38 @@ const INNER_LINKS = {
   en: {
     product: 'ABS Faucet Handles — full specifications',
     blog: 'Buyer guide: ABS vs Zinc Alloy Faucet Handles',
+    sliders: 'Shower Sliders — XH-71 push-button bracket',
+    socket: 'Quick-Install Shower Socket — XH-BRFC-303',
   },
   ru: {
     product: 'ABS-ручки для смесителей — полные характеристики',
     blog: 'Руководство: ABS или цинковый сплав',
+    sliders: 'Держатели для душа — XH-71',
+    socket: 'Быстроустанавливаемое гнездо — XH-BRFC-303',
   },
   pt: {
     product: 'Alças ABS para torneiras — especificações completas',
     blog: 'Guia: alças ABS vs liga de zinco',
+    sliders: 'Suportes deslizantes — XH-71',
+    socket: 'Encaixe de instalação rápida — XH-BRFC-303',
   },
   hi: {
     product: 'ABS फ़ॉसेट हैंडल — पूर्ण विनिर्देश',
     blog: 'गाइड: ABS बनाम जस्ता-मिश्र हैंडल',
+    sliders: 'शॉवर स्लाइडर — XH-71',
+    socket: 'क्विक-इंस्टॉल सॉकेट — XH-BRFC-303',
   },
   vi: {
     product: 'Tay gạt vòi ABS — thông số đầy đủ',
     blog: 'Hướng dẫn: tay gạt ABS và hợp kim kẽm',
+    sliders: 'Giá đỡ sen trượt — XH-71',
+    socket: 'Ổ cắm sen lắp nhanh — XH-BRFC-303',
   },
   zh: {
     product: 'ABS 水龙头手柄 — 完整规格',
     blog: '采购指南：ABS 与锌合金手柄',
+    sliders: '花洒滑座 — XH-71',
+    socket: '快装花洒插座 — XH-BRFC-303',
   },
 };
 
@@ -1933,6 +1948,20 @@ function App({ initialLang } = {}) {
                 className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
               >
                 <span>{(INNER_LINKS[lang] || INNER_LINKS.en).blog}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href={`${lang === 'en' ? '' : `/${lang}`}/products/shower-sliders/`}
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
+              >
+                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).sliders}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a
+                href={`${lang === 'en' ? '' : `/${lang}`}/products/quick-install-socket/`}
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
+              >
+                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).socket}</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
@@ -3651,6 +3680,36 @@ const contactAlias = CONTACT_ALIASES.includes(routePath.toLowerCase());
 const ROUTES = {
   '/': <App initialLang={routeLocale} />,
   '/products/abs-faucet-handles': <ProductABSHandles lang={routeLocale} />,
+  '/products/shower-sliders': (
+    <ProductLinePage
+      lang={routeLocale}
+      route="products/shower-sliders"
+      copy={SLIDER_COPY}
+      seoKey="sliders"
+      model="XH-71"
+      heroImage="/assets/products/xh-product-71.webp"
+      gallery={[
+        '/assets/products/xh-product-71.webp',
+        '/assets/products/xh-product-71-3.webp',
+        '/assets/products/xh-product-71-2.webp',
+      ]}
+    />
+  ),
+  '/products/quick-install-socket': (
+    <ProductLinePage
+      lang={routeLocale}
+      route="products/quick-install-socket"
+      copy={SOCKET_COPY}
+      seoKey="socket"
+      model="XH-BRFC-303"
+      heroImage="/assets/products/xh-product-socket-303.webp"
+      gallery={[
+        '/assets/products/xh-product-socket-303.webp',
+        '/assets/products/xh-product-socket-303-2.webp',
+        '/assets/products/xh-product-socket-303-3.webp',
+      ]}
+    />
+  ),
   '/blog/abs-vs-brass-faucet-handles': <BlogABSvsBrass lang={routeLocale} />,
 };
 

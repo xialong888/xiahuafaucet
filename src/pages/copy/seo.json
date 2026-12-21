@@ -50,5 +50,57 @@
       "title": "ABS 与锌合金水龙头手柄：B2B 采购指南（2026）",
       "desc": "面向进口商、分销商与 OEM 卫浴品牌的 ABS 与锌合金水龙头手柄对比：材质、电镀、重量、开模与到岸成本。"
     }
+  },
+  "sliders": {
+    "en": {
+      "title": "Shower Bar Slider Bracket XH-71 — Push-Button, 19–25 mm | Xiahua Sanitary",
+      "desc": "XH-71 push-button shower bar slider bracket for 19–25 mm rails. ABS body, class-9 mirror chrome, 360° rotatable cradle, individual packaging. OEM/ODM from Nan’an, China."
+    },
+    "ru": {
+      "title": "Кнопочный держатель для душа XH-71 — 19–25 мм | Xiahua Sanitary",
+      "desc": "Кнопочный держатель для душевой штанги XH-71 на штангу 19–25 мм. Корпус ABS, зеркальный хром 9 класса, поворот 360°, индивидуальная упаковка. OEM/ODM из Наньаня, Китай."
+    },
+    "pt": {
+      "title": "Suporte deslizante para chuveiro XH-71 — botão, 19–25 mm | Xiahua Sanitary",
+      "desc": "Suporte deslizante com botão XH-71 para barras de 19–25 mm. Corpo ABS, cromo espelhado classe 9, berço 360°, embalagem individual. OEM/ODM em Nan’an, China."
+    },
+    "hi": {
+      "title": "शॉवर बार स्लाइडर ब्रैकेट XH-71 — 19–25 mm | Xiahua Sanitary",
+      "desc": "XH-71 पुश-बटन शावर स्लाइडर ब्रैकेट 19–25 mm रॉड के लिए। ABS बॉडी, क्लास-9 मिरर क्रोम, 360° क्रैडल, व्यक्तिगत पैकेजिंग। OEM/ODM, नान'आन, चीन।"
+    },
+    "vi": {
+      "title": "Giá đỡ sen trượt XH-71 — nút nhấn, 19–25 mm | Xiahua Sanitary",
+      "desc": "Giá đỡ sen trượt thanh ngang XH-71 cho thanh 19–25 mm. Thân ABS, mạ crôm gương cấp 9, bệ xoay 360°, đóng gói riêng. OEM/ODM tại Nam An, Trung Quốc."
+    },
+    "zh": {
+      "title": "花洒滑座 XH-71 — 按键式 19–25 mm | 厦华卫浴",
+      "desc": "XH-71 按键式升降花洒滑座，适配 19–25 mm 淋浴杆。ABS 本体、9 级镜面铬、360° 旋转托架、独立包装。中国南安 OEM/ODM 工厂。"
+    }
+  },
+  "socket": {
+    "en": {
+      "title": "Quick-Install Shower Bracket Socket XH-BRFC-303 | Xiahua Sanitary",
+      "desc": "Patented quick-install shower bracket socket XH-BRFC-303. ABS body, silicone insert, standard handheld shower heads, individual packaging, OEM/ODM from Nan’an, China."
+    },
+    "ru": {
+      "title": "Быстросъемное гнездо для душа XH-BRFC-303 | Xiahua Sanitary",
+      "desc": "Запатентованное быстроустанавливаемое гнездо для душа XH-BRFC-303. Корпус ABS, силиконовая вставка, стандартные ручные лейки, индивидуальная упаковка. OEM/ODM из Китая."
+    },
+    "pt": {
+      "title": "Soquete de suporte de chuveiro de instalação rápida XH-BRFC-303 | Xiahua Sanitary",
+      "desc": "Soquete de suporte de chuveiro de instalação rápida XH-BRFC-303. Corpo ABS, inserto de silicone, duchas manuais padrão, embalagem individual. OEM/ODM em Nan’an, China."
+    },
+    "hi": {
+      "title": "क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट XH-BRFC-303 | Xiahua Sanitary",
+      "desc": "पेटेंटेड क्विक-इंस्टॉल शावर ब्रैकेट सॉकेट XH-BRFC-303। ABS बॉडी, सिलिकॉन इंसर्ट, मानक हैंडहेल्ड शावर हेड, व्यक्तिगत पैकेजिंग। OEM/ODM, नान'आन, चीन।"
+    },
+    "vi": {
+      "title": "Ổ cắm khung đỡ sen lắp nhanh XH-BRFC-303 | Xiahua Sanitary",
+      "desc": "Ổ cắm khung đỡ sen lắp nhanh XH-BRFC-303. Thân ABS, đệm silicon, sen cầm tay tiêu chuẩn, đóng gói riêng. OEM/ODM tại Nam An, Trung Quốc."
+    },
+    "zh": {
+      "title": "快装花洒插座 XH-BRFC-303 | 厦华卫浴",
+      "desc": "专利快装花洒插座 XH-BRFC-303。ABS 本体、硅胶插口、适配标准手持花洒、独立包装。中国南安 OEM/ODM 工厂。"
+    }
   }
 }

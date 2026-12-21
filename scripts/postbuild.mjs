@@ -185,6 +185,8 @@ for (const code of LOCALES.filter((c) => c !== "en")) {
 const PAGES = [
   { route: "products/abs-faucet-handles", key: "product" },
   { route: "blog/abs-vs-brass-faucet-handles", key: "blog" },
+  { route: "products/shower-sliders", key: "sliders" },
+  { route: "products/quick-install-socket", key: "socket" },
 ];
 
 for (const page of PAGES) {
