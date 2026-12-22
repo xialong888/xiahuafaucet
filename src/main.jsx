@@ -861,7 +861,7 @@ const products = [
 },
     images: ["/assets/products/xh-product-71.webp", "/assets/products/xh-product-71-3.webp", "/assets/products/xh-product-71-2.webp"],
     img: "/assets/products/xh-product-71.webp",
-    video: "/assets/videos/xh-71-intro.mp4"
+    video: "/assets/videos/xh-71-intro-bilingual.mp4"
   },
   {
     id: 6,
@@ -1747,7 +1747,7 @@ function App({ initialLang } = {}) {
                       poster="/assets/images/hero-poster-2.webp"
                       className="w-full h-full object-cover"
                     >
-                      <source src="/assets/videos/xh-shower-socket-video.mp4" type="video/mp4" />
+                      <source src="/assets/videos/xh-71-intro-bilingual.mp4" type="video/mp4" />
                       Your browser does not support the video tag.
                     </video>
                   )}
@@ -2758,7 +2758,7 @@ function App({ initialLang } = {}) {
                           poster="/assets/products/xh-product-71.webp"
                           className="w-full h-full object-cover"
                         >
-                          <source src="/assets/videos/xh-71-intro.mp4" type="video/mp4" />
+                          <source src="/assets/videos/xh-71-intro-bilingual.mp4" type="video/mp4" />
                           Your browser does not support the video tag.
                         </video>
                       </div>
