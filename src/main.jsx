@@ -794,12 +794,12 @@ const products = [
     certMap: { en: "ZL 2016 2 0363475.1 | SIPO Authorized", ru: "Патент ZL 2016 2 0363475.1 / SIPO", pt: "Patente ZL 2016 2 0363475.1 / SIPO", hi: "पेटेंट ZL 2016 2 0363475.1", zh: "中国国家实用新型专利 ZL 2016 2 0363475.1 | 质检全检出厂",       vi: "Bằng sáng chế ZL 2025 2 0342911.6",
 },
     descMap: {
-      en: "Engineered with Chinese National Patent ZL 2016 2 0363475.1 quick-mount mechanism. Installation requires removing the shower pipe first; the socket then snaps in quickly and holds standard handheld shower heads firmly without wobbling.",
-      ru: "Оснащен запатентованным механизмом быстрой установки ZL 2016 2 0363475.1. Для монтажа необходимо снять душевую трубу; затем гнездо быстро фиксируется и надежно удерживает ручной душ.",
-      pt: "Projetado com mecanismo de encaixe rápido sob a patente ZL 2016 2 0363475.1. A instalação exige remover o tubo do chuveiro antes de encaixar o suporte, que segura chuveiros de mão com firmeza.",
-      hi: "राष्ट्रीय पेटेंट ZL 2016 2 0363475.1 त्वरित-माउंट तंत्र के साथ डिज़ाइन किया गया। इंस्टॉलेशन के लिए शावर पाइप पहले हटाना होता है; फिर सॉकेट जल्दी लग जाता है।",
-      zh: "采用国家实用新型专利 ZL 2016 2 0363475.1 快捷卡入安装结构。安装时需先拆下花洒淋浴管，再将插座快速卡入固定；适配标准手持花洒，牢固承重不晃动，是现代简约卫浴与出口工程的理想配套配件。",
-      vi: "Kết cấu lắp nhanh có bằng sáng chế. Khi lắp đặt cần tháo ống sen trước; sau đó ổ cắm gắn nhanh và giữ sen chắc chắn.",
+      en: "Engineered with Chinese National Patent ZL 2016 2 0363475.1 quick-mount mechanism. Installation requires removing the shower pipe first; the socket then snaps in quickly. Supplied with matching inner pads to fit 22/24/25/29 mm shower pipes.",
+      ru: "Оснащен запатентованным механизмом быстрой установки ZL 2016 2 0363475.1. Для монтажа необходимо снять душевую трубу; затем гнездо быстро фиксируется. Поставляется с соответствующими внутренними прокладками под душевые трубы 22/24/25/29 мм.",
+      pt: "Projetado com mecanismo de encaixe rápido sob a patente ZL 2016 2 0363475.1. A instalação exige remover o tubo do chuveiro antes de encaixar o suporte. Acompanha insertos internos correspondentes para tubos de 22/24/25/29 mm.",
+      hi: "राष्ट्रीय पेटेंट ZL 2016 2 0363475.1 त्वरित-माउंट तंत्र के साथ डिज़ाइन किया गया। इंस्टॉलेशन के लिए शावर पाइप पहले हटाना होता है; फिर सॉकेट जल्दी लग जाता है। 22/24/25/29 mm शावर पाइप के लिए उपयुक्त इनर पैड शामिल।",
+      zh: "采用国家实用新型专利 ZL 2016 2 0363475.1 快捷卡入安装结构。安装时需先拆下花洒淋浴管，再将插座快速卡入固定；根据内垫不同适配 22/24/25/29 mm 淋浴管，牢固不晃动，是现代简约卫浴与出口工程的理想配套配件。",
+      vi: "Kết cấu lắp nhanh có bằng sáng chế. Khi lắp đặt cần tháo ống sen trước; sau đó ổ cắm gắn nhanh. Đi kèm đệm lót trong tương ứng cho ống sen 22/24/25/29 mm.",
 },
     images: ["/assets/products/xh-product-socket-303.webp", "/assets/products/xh-product-socket-303-2.webp", "/assets/products/xh-product-socket-303-3.webp"],
     img: "/assets/products/xh-product-socket-303.webp"
@@ -3599,7 +3599,7 @@ function App({ initialLang } = {}) {
                         item.model === 'XH-ABS-101' ? (lang === 'zh' ? '首创国家实用新型专利，比重加厚30%，耐酸电镀镜面光滑' : 'National patent-grade thick wall, class-9 flawless chrome finish') :
                         item.model === 'XH-SHSL-202' ? (lang === 'zh' ? '夏龙国家专利控温结构，原生ABS加厚注塑，9级镜面电镀耐酸抗蚀' : 'Xialong patented control structure, thick-wall virgin ABS, class-9 chrome') :
                         item.model === 'XH-71' ? (lang === 'zh' ? '一键按压轻便升降，内置高阻尼防滑硅胶垫，360°旋转插座' : 'One-touch push button smooth adjustment, anti-slip silicone pads, 360° swivel holder') :
-                        item.model === 'XH-BRFC-303' ? (lang === 'zh' ? '国家实用新型专利快装结构，双色极简防刮，手持花洒插拔顺畅稳固' : 'National patent quick-mount socket, dual-tone sleek finish, wobble-free grip') :
+                        item.model === 'XH-BRFC-303' ? (lang === 'zh' ? '国家实用新型专利快装结构，双色极简防刮，适配 22/24/25/29 mm 淋浴管' : 'National patent quick-mount socket, fits 22/24/25/29 mm shower pipes, wobble-free grip') :
                         item.model === 'XH-ABSGQ-101' ? (lang === 'zh' ? '独立琴键式机械切换，原生抗冲高标ABS，触感清脆顺畅不卡滞' : 'Piano-key independent actuation, virgin high-impact ABS, crisp tactile response') :
                         (lang === 'zh' ? '夏龙专利流线型设计，原生高标ABS注塑，48h耐酸电镀' : 'Xialong patented ergonomic design, virgin ABS injection, 48h acid-tested chrome');
                       return (
