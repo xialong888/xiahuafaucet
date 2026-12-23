@@ -608,10 +608,10 @@ const trans = {
   vi: {
     navHome: "Trang chủ",
     navProducts: "Sản phẩm",
-    navPatents: "Bằng sáng chế & Chứng nhận",
+    navPatents: "Bằng sáng chế",
     navGuide: "Hướng dẫn mua hàng",
     navAbout: "Nhà máy",
-    navFAQ: "Câu hỏi thường gặp",
+    navFAQ: "Hỏi đáp",
     navContact: "Liên hệ",
     cmpCorrosionHigh: "48 giờ phun sương axit",
     cmpCorrosionStd: "24 giờ phun muối",
@@ -1549,10 +1549,10 @@ function App({ initialLang } = {}) {
     <div className="min-h-screen flex flex-col bg-slate-50 font-sans selection:bg-blue-200">
       {/* HEADER NAVBAR */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm" data-component="navigation">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-6 2xl:px-8 h-20 flex items-center justify-between">
           
           {/* Logo with Real Corporate Logo Image fallback to factory icon */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 shrink-0">
             <div className="flex items-center gap-2">
               <img loading="lazy" decoding="async" 
                 src="https://sc02.alicdn.com/kf/H43f3be7076d6431080a2f10db571f6d1a.jpg" 
@@ -1573,14 +1573,14 @@ function App({ initialLang } = {}) {
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center gap-4">
-            <a href="#home" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navHome}</a>
-            <a href="#products" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
-            <a href="#patents" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
-<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
-            <a href="#factory" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
-            <a href="#faq" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
-            <a href="#contact" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navContact}</a>
+          <nav className="hidden xl:flex items-center gap-3 2xl:gap-6">
+            <a href="#home" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navHome}</a>
+            <a href="#products" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
+            <a href="#patents" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
+<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
+            <a href="#factory" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
+            <a href="#faq" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
+            <a href="#contact" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navContact}</a>
           </nav>
 
           {/* Language Selector & CTA Button */}
