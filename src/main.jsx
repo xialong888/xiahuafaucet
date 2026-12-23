@@ -44,6 +44,7 @@ const trans = {
     navHome: "Home",
     navProducts: "Products",
     navPatents: "Patents & Certifications",
+    navGuide: "Buyer Guide",
     navAbout: "Factory Showroom",
     navFAQ: "FAQ",
     navContact: "Contact Us",
@@ -156,6 +157,7 @@ const trans = {
     navHome: "Главная",
     navProducts: "Продукция",
     navPatents: "Патенты и Сертификаты",
+    navGuide: "Гид покупателя",
     navAbout: "О Заводе",
     navFAQ: "Вопросы",
     navContact: "Контакты",
@@ -268,6 +270,7 @@ const trans = {
     navHome: "Início",
     navProducts: "Produtos",
     navPatents: "Patentes & Certificações",
+    navGuide: "Guia do Comprador",
     navAbout: "Nossa Fábrica",
     navFAQ: "FAQ",
     navContact: "Contato",
@@ -380,6 +383,7 @@ const trans = {
     navHome: "होम",
     navProducts: "उत्पाद",
     navPatents: "पेटेंट और प्रमाण पत्र",
+    navGuide: "खरीद गाइड",
     navAbout: "फैक्टरी ताकत",
     navFAQ: "अक्सर पूछे जाने वाले प्रश्न",
     navContact: "संपर्क करें",
@@ -492,6 +496,7 @@ const trans = {
     navHome: "独立站首页",
     navProducts: "核心产品",
     navPatents: "国家专利与资质",
+    navGuide: "采购指南",
     navAbout: "企业厂区 Showroom",
     navFAQ: "大宗采销答疑",
     navContact: "提交询盘",
@@ -604,6 +609,7 @@ const trans = {
     navHome: "Trang chủ",
     navProducts: "Sản phẩm",
     navPatents: "Bằng sáng chế & Chứng nhận",
+    navGuide: "Hướng dẫn mua hàng",
     navAbout: "Nhà máy",
     navFAQ: "Câu hỏi thường gặp",
     navContact: "Liên hệ",
@@ -1224,40 +1230,40 @@ function applyHomeSeo(lang) {
 // engines discover the product/blog URLs mainly through these internal links.
 const INNER_LINKS = {
   en: {
-    product: 'ABS Faucet Handles — full specifications',
+    product: 'ABS Faucet Handles',
     blog: 'Buyer guide: ABS vs Zinc Alloy Faucet Handles',
-    sliders: 'Shower Sliders — XH-71 push-button bracket',
-    socket: 'Quick-Install Shower Socket — XH-BRFC-303',
+    sliders: 'ABS Shower Slider XH-71',
+    socket: 'Quick-Install Shower Socket XH-BRFC-303',
   },
   ru: {
-    product: 'ABS-ручки для смесителей — полные характеристики',
+    product: 'ABS-ручки для смесителей',
     blog: 'Руководство: ABS или цинковый сплав',
-    sliders: 'Держатели для душа — XH-71',
-    socket: 'Быстроустанавливаемое гнездо — XH-BRFC-303',
+    sliders: 'ABS держатель для душа XH-71',
+    socket: 'Быстроустанавливаемое гнездо XH-BRFC-303',
   },
   pt: {
-    product: 'Alças ABS para torneiras — especificações completas',
+    product: 'Alças ABS para torneiras',
     blog: 'Guia: alças ABS vs liga de zinco',
-    sliders: 'Suportes deslizantes — XH-71',
-    socket: 'Encaixe de instalação rápida — XH-BRFC-303',
+    sliders: 'Suporte deslizante ABS XH-71',
+    socket: 'Encaixe de instalação rápida XH-BRFC-303',
   },
   hi: {
-    product: 'ABS फ़ॉसेट हैंडल — पूर्ण विनिर्देश',
+    product: 'ABS फ़ॉसेट हैंडल',
     blog: 'गाइड: ABS बनाम जस्ता-मिश्र हैंडल',
-    sliders: 'शॉवर स्लाइडर — XH-71',
-    socket: 'क्विक-इंस्टॉल सॉकेट — XH-BRFC-303',
+    sliders: 'ABS शॉवर स्लाइडर XH-71',
+    socket: 'क्विक-इंस्टॉल सॉकेट XH-BRFC-303',
   },
   vi: {
-    product: 'Tay gạt vòi ABS — thông số đầy đủ',
+    product: 'Tay gạt vòi ABS',
     blog: 'Hướng dẫn: tay gạt ABS và hợp kim kẽm',
-    sliders: 'Giá đỡ sen trượt — XH-71',
-    socket: 'Ổ cắm sen lắp nhanh — XH-BRFC-303',
+    sliders: 'Giá đỡ sen trượt ABS XH-71',
+    socket: 'Ổ cắm sen lắp nhanh XH-BRFC-303',
   },
   zh: {
-    product: 'ABS 水龙头手柄 — 完整规格',
+    product: 'ABS 水龙头手柄',
     blog: '采购指南：ABS 与锌合金手柄',
-    sliders: '花洒滑座 — XH-71',
-    socket: '快装花洒插座 — XH-BRFC-303',
+    sliders: 'ABS 花洒滑套 XH-71',
+    socket: '快装花洒插座 XH-BRFC-303',
   },
 };
 
@@ -1567,10 +1573,11 @@ function App({ initialLang } = {}) {
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
             <a href="#home" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navHome}</a>
             <a href="#products" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
             <a href="#patents" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
+<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
             <a href="#factory" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
             <a href="#faq" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
             <a href="#contact" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navContact}</a>
@@ -1642,6 +1649,7 @@ function App({ initialLang } = {}) {
               <a href="#home" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navHome}</a>
               <a href="#products" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navProducts}</a>
               <a href="#patents" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navPatents}</a>
+<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navGuide}</a>
               <a href="#factory" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navAbout}</a>
               <a href="#faq" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navFAQ}</a>
               <a href="#contact" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navContact}</a>
@@ -1935,36 +1943,29 @@ function App({ initialLang } = {}) {
               }}>
               {t.catalogLede}
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-              <a
-                href={`${lang === 'en' ? '' : `/${lang}`}/products/abs-faucet-handles/`}
-                className="inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-blue-50 px-4 py-2.5 text-sm font-bold text-blue-900 transition-colors hover:bg-blue-100"
-              >
-                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).product}</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a
-                href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`}
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
-              >
-                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).blog}</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a
-                href={`${lang === 'en' ? '' : `/${lang}`}/products/shower-sliders/`}
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
-              >
-                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).sliders}</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-              <a
-                href={`${lang === 'en' ? '' : `/${lang}`}/products/quick-install-socket/`}
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-100"
-              >
-                <span>{(INNER_LINKS[lang] || INNER_LINKS.en).socket}</span>
-                <span aria-hidden="true">&rarr;</span>
-              </a>
-            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+<a
+href={`${lang === 'en' ? '' : `/${lang}`}/products/abs-faucet-handles/`}
+className="inline-flex items-center gap-1 rounded-lg border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-bold text-blue-900 transition-colors hover:bg-blue-100"
+>
+<span>{(INNER_LINKS[lang] || INNER_LINKS.en).product}</span>
+<span aria-hidden="true">&rarr;</span>
+</a>
+<a
+href={`${lang === 'en' ? '' : `/${lang}`}/products/shower-sliders/`}
+className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 transition-colors hover:bg-slate-100"
+>
+<span>{(INNER_LINKS[lang] || INNER_LINKS.en).sliders}</span>
+<span aria-hidden="true">&rarr;</span>
+</a>
+<a
+href={`${lang === 'en' ? '' : `/${lang}`}/products/quick-install-socket/`}
+className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 transition-colors hover:bg-slate-100"
+>
+<span>{(INNER_LINKS[lang] || INNER_LINKS.en).socket}</span>
+<span aria-hidden="true">&rarr;</span>
+</a>
+</div>
           </div>
 
           {/* Dual-Mode View Switcher Tabs (Highly interactive layout switcher) */}
