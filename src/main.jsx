@@ -1573,18 +1573,18 @@ function App({ initialLang } = {}) {
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-5 xl:gap-7">
-            <a href="#home" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navHome}</a>
-            <a href="#products" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
-            <a href="#patents" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
-<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
-            <a href="#factory" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
-            <a href="#faq" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
-            <a href="#contact" className="text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navContact}</a>
+          <nav className="hidden xl:flex items-center gap-4">
+            <a href="#home" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navHome}</a>
+            <a href="#products" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
+            <a href="#patents" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
+<a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
+            <a href="#factory" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
+            <a href="#faq" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
+            <a href="#contact" className="whitespace-nowrap text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navContact}</a>
           </nav>
 
           {/* Language Selector & CTA Button */}
-          <div className="hidden lg:flex items-center gap-4">
+          <div className="hidden xl:flex items-center gap-3">
             {/* Lang Dropdown */}
             <div className="relative flex items-center gap-1.5 bg-slate-100 p-2 rounded-lg border border-slate-200">
               <Globe size={16} className="text-slate-500" />
@@ -1615,7 +1615,7 @@ function App({ initialLang } = {}) {
           </div>
 
           {/* Mobile Hamburguer */}
-          <div className="flex lg:hidden items-center gap-3">
+          <div className="flex xl:hidden items-center gap-3">
             {/* Lang Selector on Mobile */}
             <div className="flex items-center bg-slate-100 p-1.5 rounded-lg border border-slate-200">
               <select 
@@ -1644,7 +1644,7 @@ function App({ initialLang } = {}) {
 
         {/* Mobile Flyout Menu */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden border-t border-slate-200 bg-white py-4 px-6 space-y-4 shadow-inner text-left">
+          <div className="xl:hidden border-t border-slate-200 bg-white py-4 px-6 space-y-4 shadow-inner text-left">
             <nav className="flex flex-col gap-3">
               <a href="#home" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navHome}</a>
               <a href="#products" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navProducts}</a>
