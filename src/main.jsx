@@ -1566,7 +1566,7 @@ function App({ initialLang } = {}) {
                 <Factory size={20} className="stroke-[2.5]" />
               </div>
             </div>
-            <div className="text-left">
+            <div className="hidden sm:block text-left">
               <span className="font-extrabold text-lg text-slate-900 tracking-tight block leading-none">XIALONG SANITARY</span>
               <span className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1 block">Xiahua Faucet Handles</span>
             </div>
@@ -1678,7 +1678,7 @@ function App({ initialLang } = {}) {
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             
             {/* Left Content */}
-            <div className="lg:col-span-7 space-y-6 text-left">
+            <div className="lg:col-span-7 space-y-6 text-left min-w-0">
               <div className="inline-flex items-center gap-2 bg-blue-500/15 border border-blue-400/30 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide text-blue-300">
                 <ShieldCheck size={14} className="stroke-[2.5]" />
                 <span>{t.heroBadge}</span>
@@ -1702,9 +1702,9 @@ function App({ initialLang } = {}) {
                   href={getWhatsAppLink()} 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white px-7 py-4 rounded-xl font-extrabold text-base flex items-center gap-2 transition-all transform hover:-translate-y-0.5"
+                  className="bg-green-600 hover:bg-green-700 text-white px-7 py-4 rounded-xl font-extrabold text-base flex items-center gap-2 shadow-lg shadow-green-900/20 transition-all transform hover:-translate-y-0.5"
                 >
-                  <MessageSquare size={18} className="text-green-400 fill-green-400/20" />
+                  <MessageSquare size={18} className="fill-current" />
                   <span>{t.btnWhatsApp}</span>
                 </a>
               </div>
@@ -1732,7 +1732,7 @@ function App({ initialLang } = {}) {
             </div>
 
             {/* Right Hero Image Frame (Multi-page marketing showcase: Page 1 = Shower Socket, Page 2 = Socket Video, Page 3 = Faucet Handle) */}
-            <div className="lg:col-span-5 relative">
+            <div className="lg:col-span-5 relative min-w-0">
               <div className="relative mx-auto max-w-[420px] lg:max-w-none rounded-3xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900 p-3 group">
                 
                 {/* Poster Image / Video Container */}
@@ -1802,38 +1802,38 @@ function App({ initialLang } = {}) {
                 <div className="flex items-center justify-between gap-1.5 sm:gap-2 mt-3 px-1">
                   <button
                     onClick={() => setHeroPosterPage(0)}
-                    className={`flex-1 py-2 px-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
+                    className={`min-w-0 flex-1 py-2 px-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
                       heroPosterPage === 0 
                         ? 'bg-blue-600 text-white border-blue-400 shadow-md' 
                         : 'bg-slate-800 text-slate-400 hover:text-white border-white/5 hover:bg-slate-700'
                     }`}
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-current shrink-0" />
-                    <span className="truncate">{lang === 'zh' ? '第 1 页 · 淋浴花洒插座' : 'Page 1 · Shower Socket'}</span>
+                    <span className="truncate">{lang === 'zh' ? '插座' : 'Socket'}</span>
                   </button>
 
                   <button
                     onClick={() => setHeroPosterPage(1)}
-                    className={`flex-1 py-2 px-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
+                    className={`min-w-0 flex-1 py-2 px-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
                       heroPosterPage === 1 
                         ? 'bg-blue-600 text-white border-blue-400 shadow-md' 
                         : 'bg-slate-800 text-slate-400 hover:text-white border-white/5 hover:bg-slate-700'
                     }`}
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-current shrink-0" />
-                    <span className="truncate">{lang === 'zh' ? '第 2 页 · 花洒插座视频' : 'Page 2 · Socket Video'}</span>
+                    <span className="truncate">{lang === 'zh' ? '视频' : 'Video'}</span>
                   </button>
 
                   <button
                     onClick={() => setHeroPosterPage(2)}
-                    className={`flex-1 py-2 px-2 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
+                    className={`min-w-0 flex-1 py-2 px-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer border ${
                       heroPosterPage === 2 
                         ? 'bg-blue-600 text-white border-blue-400 shadow-md' 
                         : 'bg-slate-800 text-slate-400 hover:text-white border-white/5 hover:bg-slate-700'
                     }`}
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-current shrink-0" />
-                    <span className="truncate">{lang === 'zh' ? '第 3 页 · 水龙头单把手柄' : 'Page 3 · Faucet Handle'}</span>
+                    <span className="truncate">{lang === 'zh' ? '手柄' : 'Handle'}</span>
                   </button>
                 </div>
 
@@ -2031,7 +2031,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                         backgroundColor: "rgba(250, 251, 252, 0.4)"
                       }}>
                       <span className="inline-block text-[10px] font-black text-blue-800 bg-blue-50 border border-blue-100 px-2 py-0.5 rounded leading-none uppercase tracking-wider">{p.model}</span>
-                      <span className="block font-black text-slate-800 text-sm mt-2 truncate">{p.nameMap[lang]}</span>
+                      <span className="mt-2 block min-h-[2.5rem] text-sm font-black leading-snug text-slate-800 line-clamp-2">{p.nameMap[lang]}</span>
                     </button>
                   ))}
                 </div>
@@ -2041,7 +2041,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
               <div className="grid lg:grid-cols-12 gap-8 items-start">
                 
                 {/* Left Column: Variant Showroom Gallery (All 25 images distributed beautifully here!) */}
-                <div className="lg:col-span-6 space-y-6">
+                <div className="lg:col-span-6 space-y-6 lg:sticky lg:top-24 self-start">
                   
                   {/* Big Active Image display with smooth hover & 360° Interactive Rotate */}
                   <div className="relative bg-white border border-slate-200 rounded-3xl p-3 shadow-sm group overflow-hidden">
@@ -3114,7 +3114,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                   <video 
                     controls 
                     className="w-full h-full object-contain"
-                    preload="none"
+                    preload="metadata" poster="/assets/videos/poster-hq-tour.jpg"
                   >
                     <source src="/assets/videos/633776121.mp4" type="video/mp4" />
                     Your browser does not support the video tag.
@@ -3138,7 +3138,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                   <button
                     type="button"
                     onClick={() => setVideo2Tab(0)}
-                    className={`flex-1 py-1.5 px-3 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                    className={`min-w-0 flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs leading-tight font-bold transition-all flex items-center justify-center gap-1.5 ${
                       video2Tab === 0
                         ? "bg-white text-blue-700 shadow-sm font-extrabold"
                         : "text-slate-600 hover:text-slate-900"
@@ -3150,7 +3150,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                   <button
                     type="button"
                     onClick={() => setVideo2Tab(1)}
-                    className={`flex-1 py-1.5 px-3 rounded-xl text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                    className={`min-w-0 flex-1 py-1.5 px-2 rounded-xl text-[11px] sm:text-xs leading-tight font-bold transition-all flex items-center justify-center gap-1.5 ${
                       video2Tab === 1
                         ? "bg-white text-blue-700 shadow-sm font-extrabold"
                         : "text-slate-600 hover:text-slate-900"
@@ -3167,7 +3167,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                       key="v2-molding-plating"
                       controls 
                       className="w-full h-full object-contain"
-                      preload="none"
+                      preload="metadata" poster="/assets/videos/poster-molding-plating.jpg"
                     >
                       <source src="/assets/videos/713225503.mp4" type="video/mp4" />
                       Your browser does not support the video tag.
@@ -3177,7 +3177,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                       key="v2-assembly-testing"
                       controls 
                       className="w-full h-full object-contain"
-                      preload="none"
+                      preload="metadata" poster="/assets/videos/poster-assembly-testing.jpg"
                     >
                       <source src="/assets/videos/xh-assembly-testing.mp4" type="video/mp4" />
                       Your browser does not support the video tag.

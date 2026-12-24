@@ -50,7 +50,13 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-blue-800">{s.eyebrow}</p>
           <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-            {s.h1}
+            {String(s.h1).split(/(XH-[A-Z0-9-]+)/).map((part, i) =>
+              part.startsWith('XH-') ? (
+                <span key={i} className="whitespace-nowrap">{part}</span>
+              ) : (
+                part
+              )
+            )}
           </h1>
           <p className="mt-4 text-sm leading-7 text-slate-600">{s.intro}</p>
 
@@ -63,7 +69,7 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
             ))}
           </ul>
 
-          <div className="mt-6 grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-3 text-xs">
             {s.stats.map(([label, value], i) => {
               const Icon = STAT_ICONS[i] || Ruler;
               return (
@@ -85,8 +91,8 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
             <tbody>
               {s.specs.map(([k, v], i) => (
                 <tr key={k} className={i % 2 ? 'bg-slate-50' : ''}>
-                  <th className="w-48 px-4 py-3 align-top font-bold text-slate-700">{k}</th>
-                  <td className="px-4 py-3 text-slate-600">{v}</td>
+                  <th className="w-28 px-3 py-3 align-top text-[13px] font-bold text-slate-700 sm:w-48 sm:px-4 sm:text-sm">{k}</th>
+                  <td className="break-words px-3 py-3 text-slate-600 sm:px-4">{v}</td>
                 </tr>
               ))}
             </tbody>
@@ -113,19 +119,19 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
         ))}
       </section>
 
-      <section className="mt-12 grid gap-6 lg:grid-cols-[1.1fr_1fr]">
-        <div>
-          <h2 className="text-xl font-extrabold text-slate-900">{s.faqTitle}</h2>
-          <div className="mt-4 space-y-3">
-            {s.faqs.map(([q, a]) => (
+      <section className="mt-12">
+        <h2 className="text-xl font-extrabold text-slate-900">{s.faqTitle}</h2>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          {s.faqs.map(([q, a]) => (
               <details key={q} className="rounded-xl border border-slate-200 bg-white p-4">
                 <summary className="cursor-pointer text-sm font-bold text-slate-800">{q}</summary>
                 <p className="mt-2 text-sm leading-6 text-slate-600">{a}</p>
               </details>
             ))}
-          </div>
         </div>
-        <RfqBlock model={model} intent="product" lang={lang} />
+        <div className="mx-auto mt-10 w-full max-w-3xl">
+          <RfqBlock model={model} intent="product" lang={lang} />
+        </div>
       </section>
     </PageShell>
   );

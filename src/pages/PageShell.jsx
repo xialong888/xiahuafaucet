@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, MessageCircle, Mail, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, MessageCircle, Mail, ShieldCheck, Globe, ChevronDown } from 'lucide-react';
 import { BRAND, waLink } from '../lib/site';
 
 const STRINGS = {
@@ -55,33 +55,37 @@ export default function PageShell({ children, crumb, lang }) {
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900">
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-2 px-4 sm:px-6">
-          <a href={homeHref} className="flex items-center gap-2 text-sm font-extrabold tracking-tight text-slate-900">
+          <a href={homeHref} className="flex shrink-0 items-center gap-2 whitespace-nowrap text-[13px] font-extrabold tracking-tight text-slate-900 sm:text-sm">
             <ArrowLeft size={16} className="text-blue-700" />
-            <span>XIAHUA SANITARY</span>
+            <span>XIAHUA<span className="hidden sm:inline"> SANITARY</span></span>
           </a>
           <div className="flex items-center gap-2">
-            <select
-              aria-label="Language"
-              value={activeLang}
-              onChange={switchLang}
-              className="rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-xs font-semibold text-slate-700"
-            >
-              {LANG_OPTIONS.map(([code, label]) => (
-                <option key={code} value={code}>
-                  {label}
-                </option>
-              ))}
-            </select>
+            <div className="relative">
+              <Globe size={14} className="pointer-events-none absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400" />
+              <select
+                aria-label="Language"
+                value={activeLang}
+                onChange={switchLang}
+                className="cursor-pointer appearance-none rounded-full border border-slate-200 bg-slate-50 py-1.5 pl-8 pr-7 text-xs font-bold text-slate-700 outline-none transition-colors hover:bg-slate-100 focus:border-blue-500"
+              >
+                {LANG_OPTIONS.map(([code, label]) => (
+                  <option key={code} value={code}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown size={14} className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-slate-400" />
+            </div>
             <a
               href={waLink()}
               data-loc="page-header"
-              className="hidden items-center gap-1.5 rounded-lg bg-emerald-600 px-3 py-2 text-xs font-bold text-white hover:bg-emerald-700 sm:flex"
+              className="hidden items-center gap-1.5 whitespace-nowrap rounded-lg bg-emerald-600 px-3 py-2 text-xs font-bold text-white hover:bg-emerald-700 sm:flex"
             >
               <MessageCircle size={14} /> {s.whatsapp}
             </a>
             <a
               href="#rfq"
-              className="rounded-lg bg-blue-800 px-3 py-2 text-xs font-bold text-white hover:bg-blue-900"
+              className="shrink-0 whitespace-nowrap rounded-lg bg-blue-800 px-3 py-2 text-xs font-bold text-white hover:bg-blue-900"
             >
               {s.quote}
             </a>
