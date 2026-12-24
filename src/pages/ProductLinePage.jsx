@@ -49,7 +49,7 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
         </div>
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-blue-800">{s.eyebrow}</p>
-          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+          <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl text-balance">
             {String(s.h1).split(/(XH-[A-Z0-9-]+)/).map((part, i) =>
               part.startsWith('XH-') ? (
                 <span key={i} className="whitespace-nowrap">{part}</span>

@@ -2031,7 +2031,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                         backgroundColor: "rgba(250, 251, 252, 0.4)"
                       }}>
                       <span className="inline-block text-[10px] font-black text-blue-800 bg-blue-50 border border-blue-100 px-2 py-0.5 rounded leading-none uppercase tracking-wider">{p.model}</span>
-                      <span className="mt-2 block min-h-[2.5rem] text-sm font-black leading-snug text-slate-800 line-clamp-2">{p.nameMap[lang]}</span>
+                      <span className="mt-2 min-h-[2.5rem] text-sm font-black leading-snug text-slate-800 line-clamp-2">{p.nameMap[lang]}</span>
                     </button>
                   ))}
                 </div>
