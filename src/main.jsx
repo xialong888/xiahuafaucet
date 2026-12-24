@@ -1848,7 +1848,7 @@ function App({ initialLang } = {}) {
         className="py-20 bg-white"
         data-component="features"
         style={{
-          backgroundColor: "rgb(249, 245, 220)"
+          backgroundColor: "rgb(232, 242, 255)"
         }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-12">
           
@@ -3205,7 +3205,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
         className="py-20 bg-white border-t border-slate-200"
         data-component="faq-section"
         style={{
-          backgroundColor: "rgb(249, 245, 220)"
+          backgroundColor: "rgb(232, 242, 255)"
         }}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           
