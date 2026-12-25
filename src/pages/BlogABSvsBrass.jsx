@@ -8,6 +8,16 @@ import SEO from './copy/seo.json';
 
 const PUBLISHED = '2026-11-25';
 
+const SALT_TEST = {
+  en: 'Acetic acid salt spray test \u00b7 24 hours',
+  zh: '酸性盐雾测试 \u00b7 24 小时',
+  ru: 'Испытание в соляном тумане (уксусная кислота) \u00b7 24 часа',
+  pt: 'Teste de névoa salina com ácido acético \u00b7 24 horas',
+  hi: 'एसिटिक एसिड सॉल्ट स्प्रे परीक्षण \u00b7 24 घंटे',
+  vi: 'Thử nghiệm phun muối axit axetic \u00b7 24 giờ',
+};
+
+
 export default function BlogABSvsBrass({ lang = 'en' }) {
   const s = BLOG_COPY[lang] || BLOG_COPY.en;
   const meta = SEO.blog[lang] || SEO.blog.en;
@@ -112,10 +122,29 @@ export default function BlogABSvsBrass({ lang = 'en' }) {
           </a>
         </div>
 
-        <div className="mt-10">
+      </article>
+
+      <section className="relative mt-10 overflow-hidden rounded-3xl bg-[#0b0b0d] text-white shadow-xl shadow-slate-900/10">
+        <div className="relative">
+          <div
+            aria-hidden="true"
+            className="aspect-[1280/206] w-full bg-cover bg-center"
+            style={{ backgroundImage: "url('/assets/blog/xh-handles-poster-head.jpg')" }}
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-b from-transparent to-[#0b0b0d]"
+          />
+        </div>
+        <p className="px-4 pb-1 pt-4 text-center text-sm font-bold tracking-wide text-amber-300 sm:text-base">
+          {SALT_TEST[lang] || SALT_TEST.en}
+        </p>
+        <div className="mx-auto w-full max-w-3xl px-4 pb-6 pt-3 sm:px-8 sm:pb-8">
           <RfqBlock model="ABS handle programme" intent="blog" lang={lang} />
         </div>
-      </article>
+      </section>
     </PageShell>
   );
 }
+
+
