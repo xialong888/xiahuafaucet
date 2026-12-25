@@ -44,14 +44,29 @@ export default function BlogABSvsBrass({ lang = 'en' }) {
 
   return (
     <PageShell crumb={s.crumb} lang={lang}>
-      <article className="mx-auto max-w-3xl">
-        <p className="text-xs font-bold uppercase tracking-widest text-blue-800">{s.eyebrow}</p>
-        <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-          {s.h1}
-        </h1>
-        <p className="mt-3 text-xs text-slate-500">
-          {s.publishedLabel.replace('{date}', PUBLISHED)}
-        </p>
+      <header className="relative overflow-hidden rounded-3xl bg-[#0c0c0e] text-white shadow-xl shadow-slate-900/10">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-cover"
+          style={{ backgroundImage: "url('/assets/blog/xh-handles-poster.jpg')", backgroundPosition: 'center 46%' }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b0b0d] via-[#0b0b0d]/92 to-[#0b0b0d]/38"
+        />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[#0b0b0d]/45 sm:hidden" />
+        <div className="relative px-6 py-12 sm:px-10 sm:py-16">
+          <p className="text-xs font-bold uppercase tracking-widest text-amber-300">{s.eyebrow}</p>
+          <h1 className="mt-3 max-w-2xl text-balance text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            {s.h1}
+          </h1>
+          <p className="mt-4 text-xs text-slate-300">
+            {s.publishedLabel.replace('{date}', PUBLISHED)}
+          </p>
+        </div>
+      </header>
+
+      <article className="mx-auto mt-8 max-w-3xl">
 
         {s.blocks.map((b, i) => {
           if (b.t === 'h2') {
