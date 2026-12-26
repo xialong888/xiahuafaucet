@@ -182,6 +182,7 @@ const PAGES = [
   { route: "blog/abs-vs-brass-faucet-handles", key: "blog" },
   { route: "products/shower-sliders", key: "sliders" },
   { route: "products/quick-install-socket", key: "socket" },
+  { route: "quick-find", key: "quickfind" },
 ];
 
 for (const page of PAGES) {

@@ -7,6 +7,7 @@ const groups=[
   {route:'blog/abs-vs-brass-faucet-handles', prio:'0.7', freq:'monthly'},
   {route:'products/shower-sliders', prio:'0.9', freq:'monthly'},
   {route:'products/quick-install-socket', prio:'0.9', freq:'monthly'},
+  {route:'quick-find', prio:'0.8', freq:'monthly'},
 ];
 const urlFor=(route,code)=> code==='en' ? `${SITE}/${route?route+'/':''}` : `${SITE}/${code}/${route?route+'/':''}`;
 let out='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';

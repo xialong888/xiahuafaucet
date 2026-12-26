@@ -87,6 +87,7 @@ const ROUTES = [
   ['blog', 'blog/abs-vs-brass-faucet-handles/'],
   ['sliders', 'products/shower-sliders/'],
   ['socket', 'products/quick-install-socket/'],
+  ['quickfind', 'quick-find/'],
 ];
 const LOCALES = ['en', 'ru', 'vi', 'hi', 'pt', 'zh'];
 
