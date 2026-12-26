@@ -1879,7 +1879,7 @@ function App({ initialLang } = {}) {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Advantage 1 */}
-            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:shadow-lg transition-all duration-300">
+            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
               <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center">
                 <Award size={24} className="stroke-[2]" />
               </div>
@@ -1888,7 +1888,7 @@ function App({ initialLang } = {}) {
             </div>
 
             {/* Advantage 2 */}
-            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:shadow-lg transition-all duration-300">
+            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
               <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center">
                 <FileText size={24} className="stroke-[2]" />
               </div>
@@ -1897,7 +1897,7 @@ function App({ initialLang } = {}) {
             </div>
 
             {/* Advantage 3 */}
-            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:shadow-lg transition-all duration-300">
+            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
               <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center">
                 <ShieldCheck size={24} className="stroke-[2]" />
               </div>
@@ -1906,7 +1906,7 @@ function App({ initialLang } = {}) {
             </div>
 
             {/* Advantage 4 */}
-            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:shadow-lg transition-all duration-300">
+            <div className="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-left space-y-4 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
               <div className="w-12 h-12 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center">
                 <Zap size={24} className="stroke-[2]" />
               </div>
@@ -2025,7 +2025,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                       className={`p-4 rounded-2xl border text-left transition-all duration-300 ${
                         selectedLabProduct.id === p.id
                           ? 'border-blue-800 bg-blue-50/40 ring-4 ring-blue-500/10 shadow-sm'
-                          : 'border-slate-200 bg-slate-50/50 hover:bg-slate-100 hover:border-slate-300'
+                          : 'border-slate-200 bg-slate-50/50 hover:-translate-y-0.5 hover:bg-slate-100 hover:border-slate-300'
                       }`}
                       style={{
                         backgroundColor: "rgba(250, 251, 252, 0.4)"
@@ -2848,7 +2848,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                           className={`p-3 rounded-2xl border text-left transition-all flex flex-col justify-between cursor-pointer ${
                             xh71EffectImg === '/assets/products/xh-71-scene-warm.webp'
                               ? 'bg-blue-600/30 border-blue-400 text-white shadow-lg ring-1 ring-blue-400'
-                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:bg-slate-800 hover:text-white'
+                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:-translate-y-0.5 hover:bg-slate-800 hover:text-white'
                           }`}
                         >
                           <div className="w-full aspect-[4/3] rounded-xl bg-slate-900/80 overflow-hidden mb-2 p-0.5 border border-white/10 flex items-center justify-center">
@@ -2869,7 +2869,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                           className={`p-3 rounded-2xl border text-left transition-all flex flex-col justify-between cursor-pointer ${
                             xh71EffectImg === '/assets/products/xh-71-scene-dark.webp'
                               ? 'bg-blue-600/30 border-blue-400 text-white shadow-lg ring-1 ring-blue-400'
-                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:bg-slate-800 hover:text-white'
+                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:-translate-y-0.5 hover:bg-slate-800 hover:text-white'
                           }`}
                         >
                           <div className="w-full aspect-[4/3] rounded-xl bg-slate-900/80 overflow-hidden mb-2 p-0.5 border border-white/10 flex items-center justify-center">
@@ -2890,7 +2890,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                           className={`p-3 rounded-2xl border text-left transition-all flex flex-col justify-between cursor-pointer ${
                             xh71EffectImg === '/assets/products/xh-71-scene-white.webp'
                               ? 'bg-blue-600/30 border-blue-400 text-white shadow-lg ring-1 ring-blue-400'
-                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:bg-slate-800 hover:text-white'
+                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:-translate-y-0.5 hover:bg-slate-800 hover:text-white'
                           }`}
                         >
                           <div className="w-full aspect-[4/3] rounded-xl bg-slate-900/80 overflow-hidden mb-2 p-0.5 border border-white/10 flex items-center justify-center">
@@ -2911,7 +2911,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
                           className={`p-3 rounded-2xl border text-left transition-all flex flex-col justify-between cursor-pointer ${
                             xh71EffectImg === '/assets/products/xh-71-scene-gunmetal.webp'
                               ? 'bg-blue-600/30 border-blue-400 text-white shadow-lg ring-1 ring-blue-400'
-                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:bg-slate-800 hover:text-white'
+                              : 'bg-slate-800/60 border-white/10 text-slate-300 hover:-translate-y-0.5 hover:bg-slate-800 hover:text-white'
                           }`}
                         >
                           <div className="w-full aspect-[4/3] rounded-xl bg-slate-900/80 overflow-hidden mb-2 p-0.5 border border-white/10 flex items-center justify-center">

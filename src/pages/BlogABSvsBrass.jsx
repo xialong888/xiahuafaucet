@@ -5,6 +5,7 @@ import useSeo from '../lib/useSeo';
 import { BRAND } from '../lib/site';
 import { BLOG_COPY } from './copy/blog';
 import SEO from './copy/seo.json';
+import { Check } from 'lucide-react';
 
 const PUBLISHED = '2026-11-25';
 
@@ -68,27 +69,53 @@ export default function BlogABSvsBrass({ lang = 'en' }) {
 
       <article className="mx-auto mt-8 max-w-3xl">
 
-        {s.blocks.map((b, i) => {
+        {s.blocks.map((b, i, arr) => {
+          const lastH2 = arr.reduce((acc, x, k) => (x.t === 'h2' ? k : acc), -1);
+          if (b.t === 'h2' && i === lastH2) {
+            const next = arr[i + 1];
+            return (
+              <aside
+                key={i}
+                className="relative mt-12 overflow-hidden rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-white p-6 pl-7 shadow-sm"
+              >
+                <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1.5 bg-blue-700" />
+                <div className="flex items-center gap-3">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-700 text-white">
+                    <Check size={18} strokeWidth={3} />
+                  </span>
+                  <h2 className="text-xl font-extrabold text-slate-900">{b.text}</h2>
+                </div>
+                {next && next.t === 'p' ? (
+                  <p className="mt-4 text-[15px] leading-8 text-slate-700">{next.text}</p>
+                ) : null}
+              </aside>
+            );
+          }
           if (b.t === 'h2') {
             return (
-              <h2 key={i} className="mt-8 text-xl font-extrabold text-slate-900">
+              <h2 key={i} className="mt-12 flex items-center gap-3 text-xl font-extrabold tracking-tight text-slate-900">
+                <span aria-hidden="true" className="h-5 w-1.5 shrink-0 rounded-full bg-blue-700" />
                 {b.text}
               </h2>
             );
           }
           if (b.t === 'p') {
+            const prev = arr[i - 1];
+            if (prev && prev.t === 'h2' && i - 1 === lastH2) return null;
             return (
-              <p key={i} className="mt-3 text-sm leading-7 text-slate-700">
+              <p key={i} className="mt-4 text-[15px] leading-8 text-slate-700">
                 {b.text}
               </p>
             );
           }
           if (b.t === 'list') {
             return (
-              <ul key={i} className="mt-3 space-y-2 text-sm leading-7 text-slate-700">
+              <ul key={i} className="mt-5 space-y-3 text-[15px] leading-7 text-slate-700">
                 {b.items.map((x) => (
-                  <li key={x} className="flex gap-2">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-700" />
+                  <li key={x} className="flex gap-3">
+                    <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-700">
+                      <Check size={13} strokeWidth={3} />
+                    </span>
                     <span>{x}</span>
                   </li>
                 ))}
@@ -97,26 +124,23 @@ export default function BlogABSvsBrass({ lang = 'en' }) {
           }
           if (b.t === 'table') {
             return (
-              <div
-                key={i}
-                className="mt-4 overflow-hidden rounded-2xl border border-slate-200 bg-white"
-              >
-                <table className="w-full text-left text-sm">
-                  <thead className="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
+              <div key={i} className="mt-5 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <table className="w-full min-w-[540px] text-left text-sm">
+                  <thead className="bg-blue-900 text-white">
                     <tr>
                       {b.head.map((h) => (
-                        <th key={h} className="px-4 py-3">
+                        <th key={h} className="px-4 py-3 text-xs font-bold uppercase tracking-wide">
                           {h}
                         </th>
                       ))}
                     </tr>
                   </thead>
-                  <tbody className="text-slate-600">
+                  <tbody className="divide-y divide-slate-100">
                     {b.rows.map(([c, a, z], r) => (
-                      <tr key={c} className={r % 2 ? 'bg-slate-50' : ''}>
-                        <th className="px-4 py-3 font-bold text-slate-700">{c}</th>
-                        <td className="px-4 py-3">{a}</td>
-                        <td className="px-4 py-3">{z}</td>
+                      <tr key={c} className={r % 2 ? 'bg-slate-50/70' : 'bg-white'}>
+                        <th className="whitespace-nowrap px-4 py-3 align-top font-bold text-slate-800">{c}</th>
+                        <td className="px-4 py-3 align-top text-slate-700">{a}</td>
+                        <td className="px-4 py-3 align-top text-slate-600">{z}</td>
                       </tr>
                     ))}
                   </tbody>
