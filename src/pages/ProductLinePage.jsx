@@ -17,6 +17,7 @@ export default function ProductLinePage({ lang = 'en', route, copy, seoKey, mode
   useSeo({
     title: meta.title,
     description: meta.desc,
+    keywords: meta.kw,
     canonical: url,
     jsonLd: {
       '@context': 'https://schema.org',

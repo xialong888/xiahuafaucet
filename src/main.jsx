@@ -1171,34 +1171,34 @@ const MOQ_NOTE = {
 const HOME_SEO = {
   en: {
     ogLocale: 'en_US',
-    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Faucet Handle & Sanitary Accessories OEM/ODM Manufacturer',
-    desc: "Fujian Xiahua Sanitary Ware Co., Ltd. is a leading factory manufacturing ABS faucet handles, shower sliders, and bathroom hardware accessories in Nan'an, China. Professional OEM/ODM exporter serving Southeast Asia, South America, and Middle East."
+    title: 'ABS Faucet Handle Manufacturer | Xiahua Sanitary',
+    desc: 'Faucet handle factory in Nan\'an, China: ABS handles, shower sliders, quick-install sockets. OEM/ODM, MOQ 2,000 pcs.'
   },
   ru: {
     ogLocale: 'ru_RU',
-    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Производитель ABS-ручек для смесителей и душевых аксессуаров OEM/ODM',
-    desc: 'Fujian Xiahua Sanitary Ware Co., Ltd. — завод в Наньань, Фуцзянь, Китай. ABS-ручки для смесителей, держатели для душа и быстросъёмные гнёзда для душа. OEM/ODM производство более 20 лет, экспорт в Юго-Восточную Азию, Южную Америку и на Ближний Восток.'
+    title: 'Производитель ABS-ручек для смесителей | Xiahua Sanitary',
+    desc: 'Завод в Наньане, Китай: ABS-ручки, держатели для душа, быстросъёмные гнёзда. OEM/ODM, MOQ 2 000 шт.'
   },
   pt: {
     ogLocale: 'pt_BR',
-    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Fabricante OEM/ODM de alças ABS para torneiras e acessórios de chuveiro',
-    desc: "Fabricante em Nan'an, Fujian, China. Alças ABS para torneiras, suportes deslizantes de chuveiro e encaixes de instalação rápida. Produção OEM/ODM há mais de 20 anos, exportação para Sudeste Asiático, América do Sul e Oriente Médio."
+    title: 'Fabricante de alças ABS para torneiras | Xiahua Sanitary',
+    desc: 'Fábrica em Nan\'an, China: alças ABS, suportes deslizantes, soquetes de instalação rápida. OEM/ODM, MOQ 2.000 pçs.'
   },
   hi: {
     ogLocale: 'hi_IN',
-    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | ABS फ़ॉसेट हैंडल और शॉवर एक्सेसरीज़ OEM/ODM निर्माता',
-    desc: "चीन के नान'आन, फ़ूजियान में स्थित फ़ैक्टरी। ABS फ़ॉसेट हैंडल, शॉवर स्लाइडर ब्रैकेट और क्विक-इंस्टॉल शॉवर सॉकेट। 20+ वर्षों का OEM/ODM निर्माण अनुभव; दक्षिण-पूर्व एशिया, दक्षिण अमेरिका और मध्य पूर्व को निर्यात।"
+    title: 'ABS फ़ॉसेट हैंडल निर्माता | Xiahua Sanitary',
+    desc: 'चीन के नान\'आन में फ़ैक्टरी: ABS हैंडल, शावर स्लाइडर, क्विक-इंस्टॉल सॉकेट। OEM/ODM, MOQ 2,000 pcs.'
   },
   vi: {
     ogLocale: 'vi_VN',
-    title: 'Fujian Xiahua Sanitary Ware Co., Ltd. | Nhà sản xuất tay gạt sen ABS và phụ kiện phòng tắm OEM/ODM',
-    desc: 'Nhà máy tại Nam An, Phúc Kiến, Trung Quốc. Tay gạt vòi nước ABS, giá đỡ sen trượt và ổ cắm sen lắp nhanh. Gia công OEM/ODM hơn 20 năm, xuất khẩu sang Đông Nam Á, Nam Mỹ và Trung Đông.'
+    title: 'Nhà sản xuất tay gạt vòi ABS | Xiahua Sanitary',
+    desc: 'Nhà máy tại Nam An, Trung Quốc: tay gạt ABS, giá đỡ sen trượt, ổ cắm sen lắp nhanh. OEM/ODM, MOQ 2.000 pcs.'
   },
   zh: {
     ogLocale: 'zh_CN',
-    title: '福建厦华卫浴有限公司 | ABS 水龙头手柄与花洒配件 OEM/ODM 制造商',
-    desc: '位于中国福建南安的工厂，生产 ABS 水龙头手柄、花洒滑座、快装花洒插座，20+ 年 OEM/ODM 经验，产品出口东南亚、南美与中东。'
-  }
+    title: 'ABS 水龙头手柄厂家 | 花洒滑座·快装插座 — 厦华卫浴',
+    desc: '福建厦华卫浴：中国南安 ABS 水龙头手柄、花洒滑座、快装插座厂家。OEM/ODM，起订量 2,000 件，20+ 年出口经验。'
+  },
 };
 
 const homeUrlFor = (lang) =>
@@ -3249,6 +3249,7 @@ className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-
           <RfqBlock intent="home" lang={lang} message={rfqMsg} onMessageChange={setRfqMsg} />
         </div>
       </section>
+
       {/* FOOTER */}
       <footer className="bg-slate-900 text-white py-12 border-t border-slate-800" data-component="footer">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">

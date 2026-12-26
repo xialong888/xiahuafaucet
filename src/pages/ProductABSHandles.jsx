@@ -23,6 +23,7 @@ export default function ProductABSHandles({ lang = 'en' }) {
   useSeo({
     title: meta.title,
     description: meta.desc,
+    keywords: meta.kw,
     canonical: url,
     jsonLd: {
       '@context': 'https://schema.org',
