@@ -127,36 +127,68 @@
       "kw": "quick install shower socket, shower pipe bracket, shower head holder, shower socket 22mm 24mm 25mm 29mm, patented shower bracket, OEM shower socket"
     }
   },
-  "quickfind": {
+  "quickfindHandles": {
     "en": {
-      "title": "Quick Find: Faucet Handle & Shower Accessory Specs",
-      "desc": "Browse ABS faucet handles XH-ABS-101/102, shower slider XH-71, socket XH-BRFC-303 and piano-key button XH-ABSGQ-101 with specs and photos.",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "Handles: ABS Faucet Handles XH-ABS-101 / XH-ABS-102 | Xiahua",
+      "desc": "ABS lever faucet handles XH-ABS-101 and XH-ABS-102: material, finish, certification and product photos. OEM/ODM, MOQ 2,000 pcs.",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
     },
     "zh": {
-      "title": "快速查找：手柄与高端配件规格、写真一览 | 厦华卫浴",
-      "desc": "按类别查看 ABS 水龙头手柄 XH-ABS-101/102、花洒滑套 XH-71、快装插座 XH-BRFC-303、琴键按钮 XH-ABSGQ-101 的材质、表面处理、认证与产品写真。",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "手柄类：ABS 水龙头手柄 XH-ABS-101 / XH-ABS-102 | 厦华卫浴",
+      "desc": "ABS 杠杆水龙头手柄 XH-ABS-101、XH-ABS-102 的材质、表面处理、认证与产品写真。OEM/ODM，起订量 2,000 件。",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
     },
     "ru": {
-      "title": "Быстрый поиск: характеристики ручек и фурнитуры | Xiahua Sanitary",
-      "desc": "ABS-ручки XH-ABS-101/102, держатель для душа XH-71, гнездо XH-BRFC-303, кнопка XH-ABSGQ-101: характеристики, материалы и фото.",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "Ручки: ABS-ручки для смесителей XH-ABS-101 / XH-ABS-102 | Xiahua",
+      "desc": "ABS-ручки XH-ABS-101 и XH-ABS-102: материал, покрытие, сертификация и фото. OEM/ODM, MOQ 2 000 шт.",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
     },
     "pt": {
-      "title": "Busca rápida: especificações de alças e acessórios | Xiahua Sanitary",
-      "desc": "Alças ABS XH-ABS-101/102, suporte XH-71, soquete XH-BRFC-303 e botão XH-ABSGQ-101: especificações, materiais e fotos.",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "Alças: alças ABS para torneiras XH-ABS-101 / XH-102 | Xiahua",
+      "desc": "Alças ABS XH-ABS-101 e XH-ABS-102: material, acabamento, certificação e fotos. OEM/ODM, MOQ 2.000 pçs.",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
     },
     "hi": {
-      "title": "त्वरित खोज: हैंडल और एक्सेसरी स्पेक्स | Xiahua Sanitary",
-      "desc": "ABS हैंडल XH-ABS-101/102, शावर स्लाइडर XH-71, सॉकेट XH-BRFC-303 और पियानो-की बटन XH-ABSGQ-101: सामग्री, प्रमाणन और फ़ोटो।",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "हैंडल: ABS फ़ॉसेट हैंडल XH-ABS-101 / XH-ABS-102 | Xiahua",
+      "desc": "ABS लीवर हैंडल XH-ABS-101 और XH-ABS-102: सामग्री, फ़िनिश, प्रमाणन और फ़ोटो। OEM/ODM, MOQ 2,000 pcs.",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
     },
     "vi": {
-      "title": "Tìm nhanh: thông số tay gạt và phụ kiện | Xiahua Sanitary",
-      "desc": "Tay gạt ABS XH-ABS-101/102, giá đỡ sen XH-71, ổ cắm XH-BRFC-303 và nút phím đàn XH-ABSGQ-101: vật liệu, chứng nhận và ảnh.",
-      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, faucet handle specs, product photos"
+      "title": "Tay gạt: tay gạt vòi ABS XH-ABS-101 / XH-ABS-102 | Xiahua",
+      "desc": "Tay gạt ABS XH-ABS-101 và XH-ABS-102: vật liệu, bề mặt, chứng nhận và ảnh. OEM/ODM, MOQ 2.000 pcs.",
+      "kw": "ABS faucet handle, XH-ABS-101, XH-ABS-102, lever faucet handle, faucet handle specs, faucet handle photos, OEM faucet handle"
+    }
+  },
+  "quickfindAccessories": {
+    "en": {
+      "title": "Premium Accessories: XH-71, XH-BRFC-303, XH-ABSGQ-101 | Xiahua",
+      "desc": "Shower slider XH-71, quick-install socket XH-BRFC-303 and piano-key button XH-ABSGQ-101: specs, materials and product photos.",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
+    },
+    "zh": {
+      "title": "高端配件类：XH-71 / XH-BRFC-303 / XH-ABSGQ-101 | 厦华卫浴",
+      "desc": "花洒滑套 XH-71、快装花洒插座 XH-BRFC-303、琴键式花洒按钮 XH-ABSGQ-101 的规格、材质与产品写真。",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
+    },
+    "ru": {
+      "title": "Премиальная фурнитура: XH-71, XH-BRFC-303, XH-ABSGQ-101 | Xiahua",
+      "desc": "Держатель для душа XH-71, гнездо XH-BRFC-303 и кнопочный переключатель XH-ABSGQ-101: характеристики, материалы и фото.",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
+    },
+    "pt": {
+      "title": "Acessórios premium: XH-71, XH-BRFC-303, XH-ABSGQ-101 | Xiahua",
+      "desc": "Suporte deslizante XH-71, soquete XH-BRFC-303 e botão tipo tecla XH-ABSGQ-101: especificações, materiais e fotos.",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
+    },
+    "hi": {
+      "title": "प्रीमियम एक्सेसरीज़: XH-71, XH-BRFC-303, XH-ABSGQ-101 | Xiahua",
+      "desc": "शॉवर स्लाइडर XH-71, क्विक-इंस्टॉल सॉकेट XH-BRFC-303 और पियानो-की बटन XH-ABSGQ-101: स्पेक्स, सामग्री और फ़ोटो।",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
+    },
+    "vi": {
+      "title": "Phụ kiện cao cấp: XH-71, XH-BRFC-303, XH-ABSGQ-101 | Xiahua",
+      "desc": "Giá đỡ sen trượt XH-71, ổ cắm sen lắp nhanh XH-BRFC-303 và nút phím đàn XH-ABSGQ-101: thông số, vật liệu và ảnh.",
+      "kw": "shower slider XH-71, quick-install socket XH-BRFC-303, piano-key shower button XH-ABSGQ-101, shower accessories, shower accessory specs, product photos"
     }
   }
 }

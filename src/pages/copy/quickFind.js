@@ -1,14 +1,6 @@
-// 快速查找页面文案（六语种）
+// 快速查找页面文案（六语种）：手柄类、高端配件类各自独立成页
 export const QUICK_FIND_COPY = {
   en: {
-    crumb: 'Quick Find',
-    eyebrow: 'QUICK FIND',
-    h1: 'Quick Find: specs and product photos by category',
-    lede: 'Two categories — handles and premium accessories. Each model lists material, finish, certification and real product photos.',
-    cat: {
-      handles: { title: 'Handles', desc: 'ABS lever faucet handles for OEM/ODM programmes.' },
-      accessories: { title: 'Premium accessories', desc: 'Shower sliders, quick-install sockets and piano-key buttons.' },
-    },
     labels: {
       model: 'Model',
       material: 'Material',
@@ -18,16 +10,23 @@ export const QUICK_FIND_COPY = {
       view: 'View product page',
       inquire: 'Inquire about this model',
     },
+    other: { prefix: 'Also see', handles: 'Handles', accessories: 'Premium accessories' },
+    groups: {
+      handles: {
+        crumb: 'Handles',
+        eyebrow: 'QUICK FIND · HANDLES',
+        h1: 'Handles: ABS lever faucet handles\nXH-ABS-101 / XH-ABS-102',
+        lede: 'Two ABS lever handle models for OEM/ODM programmes — material, finish, certification and real product photos.',
+      },
+      accessories: {
+        crumb: 'Premium accessories',
+        eyebrow: 'QUICK FIND · PREMIUM ACCESSORIES',
+        h1: 'Premium accessories\nXH-71, XH-BRFC-303, XH-ABSGQ-101',
+        lede: 'Shower slider, quick-install socket and piano-key shower button — specs and product photos.',
+      },
+    },
   },
   zh: {
-    crumb: '快速查找',
-    eyebrow: '快速查找',
-    h1: '快速查找：按类别查看产品规格与写真',
-    lede: '两大类：手柄类与高端配件类。每个型号列出材质、表面处理、认证与实拍写真，方便直接对照选型。',
-    cat: {
-      handles: { title: '手柄类', desc: 'ABS 水龙头杠杆手柄，XH-ABS-101 / XH-ABS-102。' },
-      accessories: { title: '高端配件类', desc: '花洒滑套、快装插座、琴键式花洒按钮。' },
-    },
     labels: {
       model: '型号',
       material: '材质',
@@ -37,16 +36,23 @@ export const QUICK_FIND_COPY = {
       view: '查看产品页',
       inquire: '咨询此型号',
     },
+    other: { prefix: '查看另一类', handles: '手柄类', accessories: '高端配件类' },
+    groups: {
+      handles: {
+        crumb: '手柄类',
+        eyebrow: '快速查找 · 手柄类',
+        h1: '手柄类：ABS 杠杆水龙头手柄\nXH-ABS-101 / XH-ABS-102',
+        lede: '两款 ABS 杠杆手柄，适用于 OEM/ODM 项目；下面列出材质、表面处理、认证与实拍写真。',
+      },
+      accessories: {
+        crumb: '高端配件类',
+        eyebrow: '快速查找 · 高端配件类',
+        h1: '高端配件类\nXH-71 / XH-BRFC-303 / XH-ABSGQ-101',
+        lede: '花洒滑套、快装插座、琴键式花洒按钮——规格与产品写真。',
+      },
+    },
   },
   ru: {
-    crumb: 'Быстрый поиск',
-    eyebrow: 'БЫСТРЫЙ ПОИСК',
-    h1: 'Быстрый поиск: характеристики и фото по категориям',
-    lede: 'Две категории — ручки и премиальная фурнитура. Для каждой модели: материал, покрытие, сертификация и реальные фото.',
-    cat: {
-      handles: { title: 'Ручки', desc: 'ABS-ручки для смесителей под OEM/ODM.' },
-      accessories: { title: 'Премиальная фурнитура', desc: 'Держатели для душа, быстросъёмные гнёзда, кнопочные переключатели.' },
-    },
     labels: {
       model: 'Модель',
       material: 'Материал',
@@ -56,16 +62,23 @@ export const QUICK_FIND_COPY = {
       view: 'Открыть страницу товара',
       inquire: 'Запросить по этой модели',
     },
+    other: { prefix: 'Смотрите также', handles: 'Ручки', accessories: 'Премиальная фурнитура' },
+    groups: {
+      handles: {
+        crumb: 'Ручки',
+        eyebrow: 'БЫСТРЫЙ ПОИСК · РУЧКИ',
+        h1: 'Ручки: ABS-ручки для смесителей\nXH-ABS-101 / XH-ABS-102',
+        lede: 'Две модели ABS-ручек для OEM/ODM: материал, покрытие, сертификация и фото.',
+      },
+      accessories: {
+        crumb: 'Премиальная фурнитура',
+        eyebrow: 'БЫСТРЫЙ ПОИСК · ФУРНИТУРА',
+        h1: 'Премиальная фурнитура\nXH-71, XH-BRFC-303, XH-ABSGQ-101',
+        lede: 'Держатель для душа, быстросъёмное гнездо и кнопочный переключатель: характеристики и фото.',
+      },
+    },
   },
   pt: {
-    crumb: 'Busca rápida',
-    eyebrow: 'BUSCA RÁPIDA',
-    h1: 'Busca rápida: especificações e fotos por categoria',
-    lede: 'Duas categorias — alças e acessórios premium. Cada modelo traz material, acabamento, certificação e fotos reais.',
-    cat: {
-      handles: { title: 'Alças', desc: 'Alças ABS para torneiras, para programas OEM/ODM.' },
-      accessories: { title: 'Acessórios premium', desc: 'Suportes deslizantes, soquetes de instalação rápida e botões tipo tecla.' },
-    },
     labels: {
       model: 'Modelo',
       material: 'Material',
@@ -75,16 +88,23 @@ export const QUICK_FIND_COPY = {
       view: 'Ver página do produto',
       inquire: 'Consultar este modelo',
     },
+    other: { prefix: 'Veja também', handles: 'Alças', accessories: 'Acessórios premium' },
+    groups: {
+      handles: {
+        crumb: 'Alças',
+        eyebrow: 'BUSCA RÁPIDA · ALÇAS',
+        h1: 'Alças: alças ABS para torneiras\nXH-ABS-101 / XH-ABS-102',
+        lede: 'Dois modelos de alça ABS para programas OEM/ODM — material, acabamento, certificação e fotos.',
+      },
+      accessories: {
+        crumb: 'Acessórios premium',
+        eyebrow: 'BUSCA RÁPIDA · ACESSÓRIOS',
+        h1: 'Acessórios premium\nXH-71, XH-BRFC-303, XH-ABSGQ-101',
+        lede: 'Suporte deslizante, soquete de instalação rápida e botão tipo tecla — especificações e fotos.',
+      },
+    },
   },
   hi: {
-    crumb: 'त्वरित खोज',
-    eyebrow: 'त्वरित खोज',
-    h1: 'त्वरित खोज: श्रेणी अनुसार स्पेक्स और प्रोडक्ट फ़ोटो',
-    lede: 'दो श्रेणियाँ — हैंडल और प्रीमियम एक्सेसरीज़। हर मॉडल में सामग्री, फ़िनिश, प्रमाणन और असली प्रोडक्ट फ़ोटो।',
-    cat: {
-      handles: { title: 'हैंडल', desc: 'OEM/ODM के लिए ABS लीवर फ़ॉसेट हैंडल।' },
-      accessories: { title: 'प्रीमियम एक्सेसरीज़', desc: 'शॉवर स्लाइडर, क्विक-इंस्टॉल सॉकेट और पियानो-की बटन।' },
-    },
     labels: {
       model: 'मॉडल',
       material: 'सामग्री',
@@ -94,16 +114,23 @@ export const QUICK_FIND_COPY = {
       view: 'प्रोडक्ट पेज देखें',
       inquire: 'इस मॉडल के बारे में पूछें',
     },
+    other: { prefix: 'यह भी देखें', handles: 'हैंडल', accessories: 'प्रीमियम एक्सेसरीज़' },
+    groups: {
+      handles: {
+        crumb: 'हैंडल',
+        eyebrow: 'त्वरित खोज · हैंडल',
+        h1: 'हैंडल: ABS लीवर फ़ॉसेट हैंडल\nXH-ABS-101 / XH-ABS-102',
+        lede: 'OEM/ODM के लिए दो ABS लीवर हैंडल मॉडल — सामग्री, फ़िनिश, प्रमाणन और असली फ़ोटो।',
+      },
+      accessories: {
+        crumb: 'प्रीमियम एक्सेसरीज़',
+        eyebrow: 'त्वरित खोज · एक्सेसरीज़',
+        h1: 'प्रीमियम एक्सेसरीज़\nXH-71, XH-BRFC-303, XH-ABSGQ-101',
+        lede: 'शॉवर स्लाइडर, क्विक-इंस्टॉल सॉकेट और पियानो-की बटन — स्पेक्स और प्रोडक्ट फ़ोटो।',
+      },
+    },
   },
   vi: {
-    crumb: 'Tìm nhanh',
-    eyebrow: 'TÌM NHANH',
-    h1: 'Tìm nhanh: thông số và ảnh sản phẩm theo danh mục',
-    lede: 'Hai danh mục — tay gạt và phụ kiện cao cấp. Mỗi mã có vật liệu, bề mặt, chứng nhận và ảnh thực tế.',
-    cat: {
-      handles: { title: 'Tay gạt', desc: 'Tay gạt vòi ABS cho chương trình OEM/ODM.' },
-      accessories: { title: 'Phụ kiện cao cấp', desc: 'Giá đỡ sen trượt, ổ cắm sen lắp nhanh và nút phím đàn.' },
-    },
     labels: {
       model: 'Mã sản phẩm',
       material: 'Vật liệu',
@@ -112,6 +139,21 @@ export const QUICK_FIND_COPY = {
       photos: 'Ảnh sản phẩm',
       view: 'Xem trang sản phẩm',
       inquire: 'Hỏi về mã này',
+    },
+    other: { prefix: 'Xem thêm', handles: 'Tay gạt', accessories: 'Phụ kiện cao cấp' },
+    groups: {
+      handles: {
+        crumb: 'Tay gạt',
+        eyebrow: 'TÌM NHANH · TAY GẠT',
+        h1: 'Tay gạt: tay gạt vòi ABS\nXH-ABS-101 / XH-ABS-102',
+        lede: 'Hai mã tay gạt ABS cho OEM/ODM — vật liệu, bề mặt, chứng nhận và ảnh thực tế.',
+      },
+      accessories: {
+        crumb: 'Phụ kiện cao cấp',
+        eyebrow: 'TÌM NHANH · PHỤ KIỆN',
+        h1: 'Phụ kiện cao cấp\nXH-71, XH-BRFC-303, XH-ABSGQ-101',
+        lede: 'Giá đỡ sen trượt, ổ cắm sen lắp nhanh và nút phím đàn — thông số và ảnh sản phẩm.',
+      },
     },
   },
 };

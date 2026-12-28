@@ -45,6 +45,8 @@ const trans = {
   en: {
     navHome: "Home",
   navQuickFind: "Quick Find",
+  navQuickFindHandles: "Handles",
+  navQuickFindAccessories: "Premium accessories",
     navProducts: "Products",
     navPatents: "Patents & Certifications",
     navGuide: "Buyer Guide",
@@ -159,6 +161,8 @@ const trans = {
   ru: {
     navHome: "Главная",
   navQuickFind: "Быстрый поиск",
+  navQuickFindHandles: "Ручки",
+  navQuickFindAccessories: "Премиальная фурнитура",
     navProducts: "Продукция",
     navPatents: "Патенты и Сертификаты",
     navGuide: "Гид покупателя",
@@ -273,6 +277,8 @@ const trans = {
   pt: {
     navHome: "Início",
   navQuickFind: "Busca rápida",
+  navQuickFindHandles: "Alças",
+  navQuickFindAccessories: "Acessórios premium",
     navProducts: "Produtos",
     navPatents: "Patentes & Certificações",
     navGuide: "Guia do Comprador",
@@ -387,6 +393,8 @@ const trans = {
   hi: {
     navHome: "होम",
   navQuickFind: "त्वरित खोज",
+  navQuickFindHandles: "हैंडल",
+  navQuickFindAccessories: "प्रीमियम एक्सेसरीज़",
     navProducts: "उत्पाद",
     navPatents: "पेटेंट और प्रमाण पत्र",
     navGuide: "खरीद गाइड",
@@ -501,6 +509,8 @@ const trans = {
   zh: {
     navHome: "独立站首页",
   navQuickFind: "快速查找",
+  navQuickFindHandles: "手柄类",
+  navQuickFindAccessories: "高端配件类",
     navProducts: "核心产品",
     navPatents: "国家专利与资质",
     navGuide: "采购指南",
@@ -615,6 +625,8 @@ const trans = {
   vi: {
     navHome: "Trang chủ",
   navQuickFind: "Tìm nhanh",
+  navQuickFindHandles: "Tay gạt",
+  navQuickFindAccessories: "Phụ kiện cao cấp",
     navProducts: "Sản phẩm",
     navPatents: "Bằng sáng chế",
     navGuide: "Hướng dẫn mua hàng",
@@ -1400,7 +1412,18 @@ function App({ initialLang } = {}) {
           <nav className="hidden xl:flex items-center gap-3 2xl:gap-6">
             <a href="#products" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navProducts}</a>
             <a href="#patents" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navPatents}</a>
-            <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/`} className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navQuickFind}</a>
+            <div className="group relative">
+              <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/handles/`} className="inline-flex items-center gap-1 whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">
+                {t.navQuickFind}
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform group-hover:rotate-180"><path d="m6 9 6 6 6-6" /></svg>
+              </a>
+              <div className="invisible absolute left-0 top-full z-50 pt-2 opacity-0 transition-opacity group-hover:visible group-hover:opacity-100">
+                <div className="min-w-[190px] rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+                  <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/handles/`} className="block whitespace-nowrap rounded-lg px-3 py-2 text-[13px] font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">{t.navQuickFindHandles}</a>
+                  <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/accessories/`} className="block whitespace-nowrap rounded-lg px-3 py-2 text-[13px] font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-800">{t.navQuickFindAccessories}</a>
+                </div>
+              </div>
+            </div>
 <a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navGuide}</a>
             <a href="#factory" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navAbout}</a>
             <a href="#faq" className="whitespace-nowrap text-[13px] 2xl:text-sm font-semibold text-slate-700 hover:text-blue-800 transition-colors">{t.navFAQ}</a>
@@ -1472,7 +1495,11 @@ function App({ initialLang } = {}) {
             <nav className="flex flex-col gap-3">
               <a href="#products" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navProducts}</a>
               <a href="#patents" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navPatents}</a>
-              <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/`} onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navQuickFind}</a>
+              <div className="space-y-1">
+                <p className="text-base font-bold text-slate-900">{t.navQuickFind}</p>
+                <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/handles/`} onClick={() => setIsMobileMenuOpen(false)} className="block rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">{t.navQuickFindHandles}</a>
+                <a href={`${lang === 'en' ? '' : `/${lang}`}/quick-find/accessories/`} onClick={() => setIsMobileMenuOpen(false)} className="block rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100">{t.navQuickFindAccessories}</a>
+              </div>
 <a href={`${lang === 'en' ? '' : `/${lang}`}/blog/abs-vs-brass-faucet-handles/`} onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navGuide}</a>
               <a href="#factory" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navAbout}</a>
               <a href="#faq" onClick={() => setIsMobileMenuOpen(false)} className="text-base font-bold text-slate-700">{t.navFAQ}</a>
@@ -3537,7 +3564,9 @@ const ROUTES = {
     />
   ),
   '/blog/abs-vs-brass-faucet-handles': <BlogABSvsBrass lang={routeLocale} />,
-  '/quick-find': <QuickFindPage lang={routeLocale} />,
+  '/quick-find': <QuickFindPage lang={routeLocale} group="handles" />,
+  '/quick-find/handles': <QuickFindPage lang={routeLocale} group="handles" />,
+  '/quick-find/accessories': <QuickFindPage lang={routeLocale} group="accessories" />,
 };
 
 const CurrentPage = contactAlias
