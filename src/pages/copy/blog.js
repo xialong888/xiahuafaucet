@@ -5,7 +5,7 @@ export const BLOG_COPY = {
     "crumb": "Blog / ABS vs Zinc Alloy",
     "eyebrow": "Buyer guide",
     "h1": "ABS vs Zinc Alloy Faucet Handles: Which Should You Specify?",
-    "publishedLabel": "Published {date} · 9 min read",
+    "publishedLabel": "Published {date}",
     "relatedTitle": "Related page",
     "relatedText": "ABS faucet handles — models, finishes and specifications",
     "blocks": [
@@ -103,7 +103,7 @@ export const BLOG_COPY = {
     "crumb": "Блог / ABS или цинковый сплав",
     "eyebrow": "Руководство покупателя",
     "h1": "ABS или цинковый сплав: какие ручки для смесителя выбрать?",
-    "publishedLabel": "Опубликовано {date} · 9 мин чтения",
+    "publishedLabel": "Опубликовано {date}",
     "relatedTitle": "Связанная страница",
     "relatedText": "ABS-ручки для смесителей — модели, покрытия и характеристики",
     "blocks": [
@@ -201,7 +201,7 @@ export const BLOG_COPY = {
     "crumb": "Blog / ABS vs liga de zinco",
     "eyebrow": "Guia do comprador",
     "h1": "Alças ABS vs liga de zinco para torneiras: qual especificar?",
-    "publishedLabel": "Publicado em {date} · 9 min de leitura",
+    "publishedLabel": "Publicado em {date}",
     "relatedTitle": "Página relacionada",
     "relatedText": "Alças ABS para torneiras — modelos, acabamentos e especificações",
     "blocks": [
@@ -299,7 +299,7 @@ export const BLOG_COPY = {
     "crumb": "ब्लॉग / ABS बनाम जस्ता मिश्र",
     "eyebrow": "खरीदार गाइड",
     "h1": "ABS बनाम जस्ता-मिश्र फ़ॉसेट हैंडल: किसे चुनें?",
-    "publishedLabel": "प्रकाशित {date} · 9 मिनट पठन",
+    "publishedLabel": "प्रकाशित {date}",
     "relatedTitle": "संबंधित पृष्ठ",
     "relatedText": "ABS फ़ॉसेट हैंडल — मॉडल, फ़िनिश और विनिर्देश",
     "blocks": [
@@ -397,7 +397,7 @@ export const BLOG_COPY = {
     "crumb": "Blog / ABS và hợp kim kẽm",
     "eyebrow": "Hướng dẫn cho nhà mua hàng",
     "h1": "Tay gạt vòi ABS và hợp kim kẽm: nên chọn loại nào?",
-    "publishedLabel": "Đăng ngày {date} · 9 phút đọc",
+    "publishedLabel": "Đăng ngày {date}",
     "relatedTitle": "Trang liên quan",
     "relatedText": "Tay gạt vòi ABS — mã hàng, lớp hoàn thiện và thông số",
     "blocks": [
@@ -495,7 +495,7 @@ export const BLOG_COPY = {
     "crumb": "博客 / ABS 与锌合金",
     "eyebrow": "采购指南",
     "h1": "ABS 还是锌合金水龙头手柄：该选哪一种？",
-    "publishedLabel": "发布于 {date} · 阅读约 9 分钟",
+    "publishedLabel": "发布于 {date}",
     "relatedTitle": "相关页面",
     "relatedText": "ABS 水龙头手柄 — 型号、表面与规格",
     "blocks": [
